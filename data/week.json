@@ -1,5 +1,5 @@
 {
- "week": "2026-11-23",
+ "week": "2026-11-30",
  "printers": [
   "Jalen",
   "Spencer",
@@ -18,15 +18,15 @@
   "pph": {
    "1": 141,
    "2": 84,
-   "3": 61,
+   "3": 59,
    "4": 48,
    "5": 99,
    "6": 39
   },
   "setup": {
-   "1": 5.9,
-   "2": 7.4,
-   "3": 4.9,
+   "1": 5.8,
+   "2": 7.3,
+   "3": 5,
    "4": 5.7,
    "5": 6.9,
    "6": 5.4
@@ -34,482 +34,58 @@
  },
  "days": [
   {
-   "day": "2026-11-23",
+   "day": "2026-11-30",
    "rows": [
     {
-     "id": "6599-finish",
-     "job": "6599",
-     "url": "https://www.printavo.com/invoices/24841891",
-     "customer": "Dixie Intermediate PTA",
-     "nickname": "Dixie PTA",
-     "location": "FINISH THE JOB — fronts + sponsor back, whatever is left of 723: Silver 184 · White 226 · Black 168 · Hthr Royal 145",
-     "qty": 723,
+     "id": "6687-lc",
+     "job": "6687",
+     "url": "https://www.printavo.com/invoices/25177672",
+     "customer": "Rebel K9 Foundations",
+     "nickname": "Rebel K9",
+     "location": "FRONT LEFT CHEST — Rebel K9 Foundations, 1c — 5 Next Level 9302 Oatmeal hoodies (all S)",
+     "qty": 5,
      "colors": 1,
      "screens": 1,
-     "img": "6599_all",
-     "due": "2026-11-23",
-     "arrived": "2026-11-16",
+     "img": "6687_mock",
+     "due": "2026-11-30",
      "inks": [
       {
-       "n": "Blue — Silver + White shirts (front + back)",
-       "hex": "#1F5FD0"
-      },
-      {
-       "n": "White — Black + Hthr Royal shirts (front + back)",
-       "hex": "#FFFFFF"
+       "n": "Green (match mockup — last run photo on the order is brighter lime)",
+       "hex": "#6F7F3A"
       }
      ],
      "tags": [
-      "CARRYOVER"
+      "VERIFY"
      ],
      "noest": true,
-     "note": "Carryover from last week — mockups only, no need to time this one. Back ink matches the front ink on each shirt color."
+     "alert": "Mockup is a BLACK hoodie — these are OATMEAL. Confirm the ink color.",
+     "note": "Blanks are in.",
+     "arrived": "2026-11-30"
     },
     {
-     "id": "6527-stamp-lc",
-     "job": "6527",
-     "url": "https://www.printavo.com/invoices/24524941",
-     "customer": "Swell Soda — Dillon",
-     "nickname": "Swell Soda",
-     "location": "LEFT CHEST — birds + \"Maui, Hawaii\", 1c INK SWAP — 50 DM130: 26 Flint Blue Heather + 24 Heather Charcoal",
-     "qty": 50,
+     "id": "6687-back",
+     "job": "6687",
+     "url": "https://www.printavo.com/invoices/25177672",
+     "customer": "Rebel K9 Foundations",
+     "nickname": "Rebel K9",
+     "location": "FULL BACK — Rebel K9 Foundations, 1c — same 5",
+     "qty": 5,
      "colors": 1,
      "screens": 1,
-     "img": "6527_blue",
-     "due": "2026-11-23",
+     "img": "6687_mock",
+     "due": "2026-11-30",
      "inks": [
       {
-       "n": "Navy — Flint Blue Heather (26)",
-       "hex": "#1B2A4A"
-      },
-      {
-       "n": "White — Heather Charcoal (24)",
-       "hex": "#FFFFFF"
-      }
-     ],
-     "tags": [
-      "INK SWAP"
-     ],
-     "arrived": "2026-11-11",
-     "note": "5 designs on this job. Order says NAVY ink; the Heather Charcoal mockup shows WHITE. Blanks in (ETA was Wed 11/11)."
-    },
-    {
-     "id": "6527-stamp-back",
-     "job": "6527",
-     "url": "https://www.printavo.com/invoices/24524941",
-     "customer": "Swell Soda — Dillon",
-     "nickname": "Swell Soda",
-     "location": "FULL BACK — Swell Soda Co. stamp, 1c INK SWAP — same 50",
-     "qty": 50,
-     "colors": 1,
-     "screens": 1,
-     "img": "6527_char",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Navy — Flint Blue Heather (26)",
-       "hex": "#1B2A4A"
-      },
-      {
-       "n": "White — Heather Charcoal (24)",
-       "hex": "#FFFFFF"
-      }
-     ],
-     "tags": [
-      "INK SWAP"
-     ],
-     "arrived": "2026-11-11"
-    },
-    {
-     "id": "6527-russet-front",
-     "job": "6527",
-     "url": "https://www.printavo.com/invoices/24524941",
-     "customer": "Swell Soda — Dillon",
-     "nickname": "Swell Soda",
-     "location": "FULL FRONT — Swell arch / palm — 32 DM108 Heathered Russet",
-     "qty": 32,
-     "colors": 1,
-     "screens": 1,
-     "img": "6527_russet",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Cream (mockup) — order says BOX BROWN",
-       "hex": "#EDE3CF"
+       "n": "Green (match mockup — last run photo on the order is brighter lime)",
+       "hex": "#6F7F3A"
       }
      ],
      "tags": [
       "VERIFY"
      ],
-     "arrived": "2026-11-11",
-     "noest": true
+     "noest": true,
+     "arrived": "2026-11-30"
     },
-    {
-     "id": "6527-tan-front",
-     "job": "6527",
-     "url": "https://www.printavo.com/invoices/24524941",
-     "customer": "Swell Soda — Dillon",
-     "nickname": "Swell Soda",
-     "location": "FULL FRONT — Swell Soda sunset, baby pink + cream — 24 DM130 Desert Tan Heather",
-     "qty": 24,
-     "colors": 2,
-     "screens": 2,
-     "img": "6527_tan",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Baby pink",
-       "hex": "#E3B5DC"
-      },
-      {
-       "n": "Cream",
-       "hex": "#EDE3CF"
-      }
-     ],
-     "arrived": "2026-11-11",
-     "tags": []
-    },
-    {
-     "id": "6527-bay-front",
-     "job": "6527",
-     "url": "https://www.printavo.com/invoices/24524941",
-     "customer": "Swell Soda — Dillon",
-     "nickname": "Swell Soda",
-     "location": "FULL FRONT — Swell Soda sunset, dark sage + cream — 32 Comfort Colors 1717 Bay",
-     "qty": 32,
-     "colors": 2,
-     "screens": 2,
-     "img": "6527_bay",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Dark sage green (match mockup)",
-       "hex": "#6F7C6C"
-      },
-      {
-       "n": "Cream",
-       "hex": "#EDE3CF"
-      }
-     ],
-     "tags": [
-      "VERIFY"
-     ],
-     "arrived": "2026-11-11",
-     "noest": true
-    },
-    {
-     "id": "6527-wives-lc",
-     "job": "6527",
-     "url": "https://www.printavo.com/invoices/24524941",
-     "customer": "Swell Soda — Dillon",
-     "nickname": "Swell Soda",
-     "location": "FRONT LEFT CHEST — Swell hibiscus, 1c INK SWAP — 60 Comfort Colors 1717: 24 White + 36 Espresso",
-     "qty": 60,
-     "colors": 1,
-     "screens": 1,
-     "img": "6527_white",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Coral — White tees (24)",
-       "hex": "#F4826A"
-      },
-      {
-       "n": "Light pink — Espresso tees (36)",
-       "hex": "#E9BFC6"
-      }
-     ],
-     "tags": [
-      "INK SWAP"
-     ],
-     "arrived": "2026-11-11"
-    },
-    {
-     "id": "6527-wives-back",
-     "job": "6527",
-     "url": "https://www.printavo.com/invoices/24524941",
-     "customer": "Swell Soda — Dillon",
-     "nickname": "Swell Soda",
-     "location": "FULL BACK — Secret Lives of Maui Wives, 1c INK SWAP — same 60",
-     "qty": 60,
-     "colors": 1,
-     "screens": 1,
-     "img": "6527_espresso",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Coral — White tees (24)",
-       "hex": "#F4826A"
-      },
-      {
-       "n": "Light pink — Espresso tees (36)",
-       "hex": "#E9BFC6"
-      }
-     ],
-     "tags": [
-      "INK SWAP"
-     ],
-     "arrived": "2026-11-11"
-    },
-    {
-     "id": "6626-oval-lc",
-     "job": "6626",
-     "url": "https://www.printavo.com/invoices/24961311",
-     "customer": "365 HVAC (Tanner) — reorder",
-     "nickname": "365 HVAC",
-     "location": "LEFT CHEST — 365 HVAC OVAL logo, 1c — HALF the order, 71: 24 IND4000 Desert Duck Camo + 47 DT6100 New Navy",
-     "qty": 71,
-     "colors": 1,
-     "screens": 1,
-     "img": "6626_mock",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Cream / light tan (match mockup)",
-       "hex": "#E6DFCF"
-      }
-     ],
-     "tags": [
-      "SPLIT",
-      "VERIFY"
-     ],
-     "alert": "SPLIT IN HALF by logo — half get the OVAL, half get the 365HVAC WORDMARK. Left chest only, NO back print. Camo hoodies still show ORDERED — confirm they are in.",
-     "note": "Oval half: camo S4 M5 L10 XL5 · navy M10 L13 XL12 2XL10 3XL2. Wordmark half: camo S3 M5 L10 XL5 · navy M10 L12 XL13 2XL10 3XL3. Mockup shows camo only — confirm ink on New Navy."
-    },
-    {
-     "id": "6626-word-lc",
-     "job": "6626",
-     "url": "https://www.printavo.com/invoices/24961311",
-     "customer": "365 HVAC (Tanner) — reorder",
-     "nickname": "365 HVAC",
-     "location": "LEFT CHEST — 365HVAC WORDMARK logo, 1c — other HALF, 71: 23 IND4000 Desert Duck Camo + 48 DT6100 New Navy",
-     "qty": 71,
-     "colors": 1,
-     "screens": 1,
-     "img": "6626_mock",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Cream / light tan (match mockup)",
-       "hex": "#E6DFCF"
-      }
-     ],
-     "tags": [
-      "SPLIT",
-      "VERIFY"
-     ]
-    },
-    {
-     "id": "6656-lc",
-     "job": "6656",
-     "url": "https://www.printavo.com/invoices/25092491",
-     "customer": "Upper Mesa Recovery — reorder",
-     "nickname": "Upper Mesa Recovery",
-     "location": "FRONT LEFT CHEST — UMR, BLACK — 48 Gildan 18500 Neon Blue hoodies (12 L · 24 XL · 12 2XL)",
-     "qty": 48,
-     "colors": 1,
-     "screens": 1,
-     "img": "6656_mock",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "Black",
-       "hex": "#111111"
-      }
-     ],
-     "tags": [],
-     "arrived": "2026-11-09",
-     "note": "Repeat of 6186. Press log 7/3: FLC black. Back: 1815 maroon, flash, 1815/3115 color pull, flash, black."
-    },
-    {
-     "id": "6656-back",
-     "job": "6656",
-     "url": "https://www.printavo.com/invoices/25092491",
-     "customer": "Upper Mesa Recovery — reorder",
-     "nickname": "Upper Mesa Recovery",
-     "location": "FULL BACK — Upper Mesa Recovery mesa, maroon / teal / black — same 48",
-     "qty": 48,
-     "colors": 3,
-     "screens": 3,
-     "img": "6656_mock",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "PMS 1815 maroon",
-       "hex": "#7C2529"
-      },
-      {
-       "n": "PMS 3115 teal (color pull w/ 1815)",
-       "hex": "#00C1D5"
-      },
-      {
-       "n": "Black",
-       "hex": "#111111"
-      }
-     ],
-     "tags": [],
-     "arrived": "2026-11-09",
-     "noest": true
-    },
-    {
-     "id": "6675-loc1",
-     "job": "6675",
-     "url": "https://www.printavo.com/invoices/25133925",
-     "customer": "Allout — Kishigo hi-vis vests",
-     "nickname": "Allout vests",
-     "location": "FRONT LEFT POCKET — AC triangle mark, BLACK — all 60 Kishigo 1195 Lime vests (45 Construction + 15 Concrete)",
-     "qty": 60,
-     "colors": 1,
-     "screens": 1,
-     "img": "6675_construction",
-     "due": "2026-11-23",
-     "arrived": "2026-11-12",
-     "inks": [
-      {
-       "n": "Black",
-       "hex": "#111111"
-      }
-     ],
-     "tags": [],
-     "note": "Same AC mark on the front of all 60. Backs are two different logos: 45 ALLOUT CONSTRUCTION, 15 ALLOUT CONCRETE. Blanks received."
-    },
-    {
-     "id": "6675-loc2",
-     "job": "6675",
-     "url": "https://www.printavo.com/invoices/25133925",
-     "customer": "Allout — Kishigo hi-vis vests",
-     "nickname": "Allout vests",
-     "location": "FULL BACK — ALLOUT CONSTRUCTION, BLACK — 45 Construction vests",
-     "qty": 45,
-     "colors": 1,
-     "screens": 1,
-     "img": "6675_construction",
-     "due": "2026-11-23",
-     "arrived": "2026-11-12",
-     "inks": [
-      {
-       "n": "Black",
-       "hex": "#111111"
-      }
-     ],
-     "tags": []
-    },
-    {
-     "id": "6675-back-concrete",
-     "job": "6675",
-     "url": "https://www.printavo.com/invoices/25133925",
-     "customer": "Allout — Kishigo hi-vis vests",
-     "nickname": "Allout vests",
-     "location": "FULL BACK — ALLOUT CONCRETE, black + grey triangle — 15 Concrete vests",
-     "qty": 15,
-     "colors": 2,
-     "screens": 2,
-     "img": "6675_concrete",
-     "due": "2026-11-23",
-     "arrived": "2026-11-12",
-     "inks": [
-      {
-       "n": "Grey triangle (match mockup)",
-       "hex": "#8A9A5B"
-      },
-      {
-       "n": "Black",
-       "hex": "#111111"
-      }
-     ],
-     "tags": [
-      "VERIFY"
-     ],
-     "noest": true
-    },
-    {
-     "id": "6683-front",
-     "job": "6683",
-     "url": "https://www.printavo.com/invoices/25157496",
-     "customer": "Taco Plaza — reorder",
-     "nickname": "Taco Plaza",
-     "location": "FRONT LEFT CHEST — sombrero mustache logo, 3c — 52 Black: 40 DM108 tees + 12 Gildan 18600 zip hoodies",
-     "qty": 52,
-     "colors": 3,
-     "screens": 3,
-     "img": "6683_mock",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "White",
-       "hex": "#FFFFFF"
-      },
-      {
-       "n": "Kelly Green PMS 348C",
-       "hex": "#00843D"
-      },
-      {
-       "n": "Bright Red PMS 186C",
-       "hex": "#C8102E"
-      }
-     ],
-     "tags": [
-      "REORDER"
-     ],
-     "note": "Reorder of #5913 — same art / films (mockup is from 5913). 6 screens total, shared across tees + zips. Blanks ETA Thu 11/12."
-    },
-    {
-     "id": "6683-back",
-     "job": "6683",
-     "url": "https://www.printavo.com/invoices/25157496",
-     "customer": "Taco Plaza — reorder",
-     "nickname": "Taco Plaza",
-     "location": "FULL BACK — TACOS PLAZA, 3c — same 52 (zip hoodies too)",
-     "qty": 52,
-     "colors": 3,
-     "screens": 3,
-     "img": "6683_mock",
-     "due": "2026-11-23",
-     "inks": [
-      {
-       "n": "White",
-       "hex": "#FFFFFF"
-      },
-      {
-       "n": "Kelly Green PMS 348C",
-       "hex": "#00843D"
-      },
-      {
-       "n": "Bright Red PMS 186C",
-       "hex": "#C8102E"
-      }
-     ],
-     "tags": [
-      "REORDER"
-     ]
-    }
-   ],
-   "flags": [
-    [
-     "CREW",
-     "Jalen + Corey. ~9.7 press-hrs carded, plus whatever is left of 6599."
-    ],
-    [
-     "RUN ORDER",
-     "6599 Dixie PTA finish → 6527 Swell Soda (7 runs) → 6626 365 HVAC → 6656 Upper Mesa → 6675 vests → 6683 Taco Plaza."
-    ],
-    [
-     "VERIFY",
-     "6626 — split in half by logo (oval / wordmark), left chest only; camo hoodies still show ordered; ink on New Navy. 6675 vests — Concrete back shows 2 colors (black + grey triangle), priced 1c. 6527 — russet ink: order says BOX BROWN, mockup is cream."
-    ],
-    [
-     "NOT PRESS",
-     "6527 — 56 Ivory 1717 tees are DTF (heat press). 6626 golf balls (6)."
-    ],
-    [
-     "SCREEN ROOM",
-     "Tuesday is 6658 C3 — 356 pcs, LC + back — plus 6638 AO (5 screens). Burn today."
-    ]
-   ]
-  },
-  {
-   "day": "2026-11-24",
-   "rows": [
     {
      "id": "6658-lc",
      "job": "6658",
@@ -521,7 +97,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6658_mock",
-     "due": "2026-11-23",
+     "due": "2026-11-30",
      "inks": [
       {
        "n": "Tan — black garments (155)",
@@ -538,7 +114,8 @@
      ],
      "noest": true,
      "alert": "Order says LEFT CHEST + FULL BACK, but 3 of the 4 mockups show a big CENTER FRONT buckle — confirm placement. Ink for the 6 youth Military Green not shown.",
-     "note": "Toddler / infant pieces need the small platen. Blanks ETA Fri 11/13 — order still shows ORDERED, confirm they are in."
+     "note": "Toddler / infant pieces need the small platen. Blanks are in.",
+     "arrived": "2026-11-30"
     },
     {
      "id": "6658-back",
@@ -551,7 +128,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6658_mock",
-     "due": "2026-11-23",
+     "due": "2026-11-30",
      "inks": [
       {
        "n": "Tan — black garments (155)",
@@ -565,129 +142,171 @@
      "tags": [
       "INK SWAP"
      ],
+     "noest": true,
+     "arrived": "2026-11-30"
+    },
+    {
+     "id": "6704-lc",
+     "job": "6704",
+     "url": "https://www.printavo.com/invoices/25229242",
+     "customer": "EZ Turf Co — 1st order",
+     "nickname": "EZ Turf",
+     "location": "LEFT CHEST 4\" — EZ Turf full logo, 1c INK SWAP — 25: 14 DM130 tees + 4 DT1101 hoodies + 3 DM132 long sleeves + 4 MM1014 polos",
+     "qty": 25,
+     "colors": 1,
+     "screens": 1,
+     "img": "6704_tee",
+     "due": "2026-11-30",
+     "arrived": "2026-11-30",
+     "inks": [
+      {
+       "n": "Black — light garments",
+       "hex": "#111111"
+      },
+      {
+       "n": "White — dark garments (Black, New Navy…)",
+       "hex": "#FFFFFF"
+      }
+     ],
+     "tags": [
+      "INK SWAP"
+     ],
+     "noest": true,
+     "note": "Sample order — 1–2 of each color. Polos: Deep Black prints WHITE, Insignia Blue prints BLACK. Same logo goes on the sweatpants."
+    },
+    {
+     "id": "6704-back",
+     "job": "6704",
+     "url": "https://www.printavo.com/invoices/25229242",
+     "customer": "EZ Turf Co — 1st order",
+     "nickname": "EZ Turf",
+     "location": "FULL BACK 12\" — EZ Turf grass only, 1c INK SWAP — 18: 14 DM130 tees + 4 DT1101 hoodies",
+     "qty": 18,
+     "colors": 1,
+     "screens": 1,
+     "img": "6704_tee",
+     "due": "2026-11-30",
+     "arrived": "2026-11-30",
+     "inks": [
+      {
+       "n": "Black — light garments",
+       "hex": "#111111"
+      },
+      {
+       "n": "White — dark garments (Black, New Navy…)",
+       "hex": "#FFFFFF"
+      }
+     ],
+     "tags": [
+      "INK SWAP"
+     ],
      "noest": true
     },
     {
-     "id": "6638-chest",
-     "job": "6638",
-     "url": "https://www.printavo.com/invoices/25028205",
-     "customer": "Lattitude — AO Construction PO #5044-17764 — CUST-SUPPLIED",
-     "nickname": "AO Construction",
-     "location": "CENTER CHEST 10\" — AO logo, black/white, 3 screens — 79: 60 6210 tees (Warm Grey · Hthr Columbia Blue · Hthr Redwood) + 19 797 White mock turtlenecks",
-     "qty": 79,
-     "colors": 2,
-     "screens": 3,
-     "due": "2026-11-24",
+     "id": "6704-sleeve",
+     "job": "6704",
+     "url": "https://www.printavo.com/invoices/25229242",
+     "customer": "EZ Turf Co — 1st order",
+     "nickname": "EZ Turf",
+     "location": "RIGHT SLEEVE 2.81\" — EZ TURF vertical, 1c INK SWAP — 3 DM132 long sleeves: Flint Blue Hthr, Grey Frost (black ink), Black (white ink)",
+     "qty": 3,
+     "colors": 1,
+     "screens": 1,
+     "img": "6704_ls",
+     "due": "2026-11-30",
+     "arrived": "2026-11-30",
      "inks": [
       {
-       "n": "Black",
+       "n": "Black — light garments",
        "hex": "#111111"
       },
+      {
+       "n": "White — dark garments (Black, New Navy…)",
+       "hex": "#FFFFFF"
+      }
+     ],
+     "tags": [
+      "INK SWAP"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6704-leg",
+     "job": "6704",
+     "url": "https://www.printavo.com/invoices/25229242",
+     "customer": "EZ Turf Co — 1st order",
+     "nickname": "EZ Turf",
+     "location": "LEFT PANT LEG above the knee, 4\" — EZ Turf logo, WHITE — 4 PC78SP sweatpants: 2 Navy + 2 Jet Black",
+     "qty": 4,
+     "colors": 1,
+     "screens": 1,
+     "img": "6704_pant",
+     "due": "2026-11-30",
+     "arrived": "2026-11-30",
+     "inks": [
       {
        "n": "White",
        "hex": "#FFFFFF"
       }
      ],
-     "tags": [
-      "CUST-SUPPLIED",
-      "VERIFY"
-     ],
-     "note": "NO MOCKUP IN PRINTAVO — art on the order. Customer-supplied blanks — count in.",
-     "alert": "Email proof required on the chest — Zach asked about the width (10\" or our call). Ships 11/25.",
-     "noest": true
-    },
-    {
-     "id": "6638-sleeve",
-     "job": "6638",
-     "url": "https://www.printavo.com/invoices/25028205",
-     "customer": "Lattitude — AO Construction PO #5044-17764 — CUST-SUPPLIED",
-     "nickname": "AO Construction",
-     "location": "LEFT SLEEVE 4\" — Dixie, BLACK, 2 screens — same 79",
-     "qty": 79,
-     "colors": 1,
-     "screens": 2,
-     "due": "2026-11-24",
-     "inks": [
-      {
-       "n": "Black",
-       "hex": "#111111"
-      }
-     ],
-     "tags": [
-      "CUST-SUPPLIED"
-     ],
-     "noest": true
+     "tags": [],
+     "noest": true,
+     "note": "Same screen as the left chest."
     }
    ],
    "flags": [
     [
      "CREW",
-     "Jalen + Corey. ~11.0 press-hrs carded."
+     "Jalen + Spencer. ~10.0 press-hrs carded."
     ],
     [
      "RUN ORDER",
-     "6658 C3 Christmas (LC, then back) → 6638 AO Construction (ships 11/25)."
-    ],
-    [
-     "COUNT IN",
-     "6638 AO Construction — customer-supplied."
+     "6687 Rebel K9 (5 pcs) → 6658 C3 Christmas (LC, then back — 356) → 6704 EZ Turf samples (4 short runs)."
     ],
     [
      "VERIFY",
-     "6658 — LC vs center-front placement; ink for 6 youth Military Green; blanks still show ordered. 6638 — email proof on the chest before screens."
+     "6658 — LC vs center-front placement; ink for 6 youth Military Green. 6687 — ink color on oatmeal."
     ],
     [
      "NOT PRESS",
-     "6658 hats + leather / woven patches (heat press) · Carhartt jackets (embroidery) · 6 Deadwood camo hoodies ship BLANK."
+     "6658 hats + leather / woven patches (heat press) · Carhartt jackets (embroidery) · 6 Deadwood camo hoodies ship blank. 6704 — 6 Zapped hats, leather patch (hats still show ordered)."
     ]
    ]
   },
   {
-   "day": "2026-11-25",
+   "day": "2026-12-01",
    "rows": [
     {
-     "id": "6687-lc",
-     "job": "6687",
-     "url": "https://www.printavo.com/invoices/25177672",
-     "customer": "Rebel K9 Foundations",
-     "nickname": "Rebel K9",
-     "location": "FRONT LEFT CHEST — Rebel K9 Foundations, 1c — 5 Next Level 9302 Oatmeal hoodies (all S)",
-     "qty": 5,
-     "colors": 1,
-     "screens": 1,
-     "img": "6687_mock",
-     "due": "2026-11-25",
-     "inks": [
-      {
-       "n": "Green (match mockup — last run photo on the order is brighter lime)",
-       "hex": "#6F7F3A"
-      }
-     ],
+     "id": "6680-loc1",
+     "job": "6680",
+     "url": "https://www.printavo.com/invoices/25148811",
+     "customer": "Winter hoodies (Bart Taylor)",
+     "nickname": "Winter hoodies",
+     "location": "LOCATION 1 (see order) — 3c — 65 DT6100 hoodies: 33 Black + 32 Light Heather Grey",
+     "qty": 65,
+     "colors": 3,
+     "screens": 3,
+     "due": "2026-12-01",
+     "inks": [],
      "tags": [
       "VERIFY"
      ],
      "noest": true,
-     "alert": "Mockup is a BLACK hoodie — these are OATMEAL. Confirm the ink color.",
-     "note": "Blanks ETA Thu 11/12."
+     "alert": "No mockup or imprint details on the order — hold screens until art is confirmed.",
+     "note": "Blanks ETA Wed 11/25 — 22 Lt Hthr Grey still show ORDERED."
     },
     {
-     "id": "6687-back",
-     "job": "6687",
-     "url": "https://www.printavo.com/invoices/25177672",
-     "customer": "Rebel K9 Foundations",
-     "nickname": "Rebel K9",
-     "location": "FULL BACK — Rebel K9 Foundations, 1c — same 5",
-     "qty": 5,
-     "colors": 1,
-     "screens": 1,
-     "img": "6687_mock",
-     "due": "2026-11-25",
-     "inks": [
-      {
-       "n": "Green (match mockup — last run photo on the order is brighter lime)",
-       "hex": "#6F7F3A"
-      }
-     ],
+     "id": "6680-loc2",
+     "job": "6680",
+     "url": "https://www.printavo.com/invoices/25148811",
+     "customer": "Winter hoodies (Bart Taylor)",
+     "nickname": "Winter hoodies",
+     "location": "LOCATION 2 (see order) — 3c — same 65",
+     "qty": 65,
+     "colors": 3,
+     "screens": 3,
+     "due": "2026-12-01",
+     "inks": [],
      "tags": [
       "VERIFY"
      ],
@@ -704,7 +323,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6676_brown",
-     "due": "2026-11-25",
+     "due": "2026-12-01",
      "inks": [
       {
        "n": "Orange — Black DM130 (47)",
@@ -720,8 +339,9 @@
       "VERIFY"
      ],
      "noest": true,
-     "alert": "NL6210 tees (Coyote Brown, Black, Heavy Metal — 141 pcs) show NOT ORDERED. Priced 2c per location; mockups show 1 ink. Sleeve art is not on any mockup.",
-     "note": "Black DM130 are in (ETA was Wed 11/11)."
+     "alert": "Priced 2c per location; mockups show 1 ink. Sleeve art is not on any mockup.",
+     "note": "All tees are in.",
+     "arrived": "2026-11-30"
     },
     {
      "id": "6676-rx-back",
@@ -734,7 +354,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6676_blackorange",
-     "due": "2026-11-25",
+     "due": "2026-12-01",
      "inks": [
       {
        "n": "Orange — Black DM130 (47)",
@@ -749,7 +369,8 @@
       "INK SWAP",
       "VERIFY"
      ],
-     "noest": true
+     "noest": true,
+     "arrived": "2026-11-30"
     },
     {
      "id": "6676-rx-sleeve",
@@ -762,7 +383,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6676_brown",
-     "due": "2026-11-25",
+     "due": "2026-12-01",
      "inks": [
       {
        "n": "Orange — Black DM130 (47)",
@@ -777,7 +398,8 @@
       "INK SWAP",
       "VERIFY"
      ],
-     "noest": true
+     "noest": true,
+     "arrived": "2026-11-30"
     },
     {
      "id": "6676-flag-lc",
@@ -790,7 +412,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6676_flagblk",
-     "due": "2026-11-25",
+     "due": "2026-12-01",
      "inks": [
       {
        "n": "White",
@@ -800,7 +422,8 @@
      "tags": [
       "VERIFY"
      ],
-     "noest": true
+     "noest": true,
+     "arrived": "2026-11-30"
     },
     {
      "id": "6676-flag-back",
@@ -813,7 +436,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6676_flaghm",
-     "due": "2026-11-25",
+     "due": "2026-12-01",
      "inks": [
       {
        "n": "White",
@@ -823,7 +446,8 @@
      "tags": [
       "VERIFY"
      ],
-     "noest": true
+     "noest": true,
+     "arrived": "2026-11-30"
     },
     {
      "id": "6676-flag-sleeve",
@@ -836,7 +460,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6676_flagblk",
-     "due": "2026-11-25",
+     "due": "2026-12-01",
      "inks": [
       {
        "n": "White",
@@ -846,81 +470,94 @@
      "tags": [
       "VERIFY"
      ],
-     "noest": true
-    },
-    {
-     "id": "6680-loc1",
-     "job": "6680",
-     "url": "https://www.printavo.com/invoices/25148811",
-     "customer": "Winter hoodies (Bart Taylor)",
-     "nickname": "Winter hoodies",
-     "location": "LOCATION 1 (see order) — 3c — 65 DT6100 hoodies: 33 Black + 32 Light Heather Grey",
-     "qty": 65,
-     "colors": 3,
-     "screens": 3,
-     "due": "2026-11-24",
-     "inks": [],
-     "tags": [
-      "VERIFY"
-     ],
      "noest": true,
-     "alert": "BLANKS ETA Wed 11/25 — after the 11/24 production date. No mockup or imprint details on the order.",
-     "note": "NO MOCKUP IN PRINTAVO — art on the order."
-    },
-    {
-     "id": "6680-loc2",
-     "job": "6680",
-     "url": "https://www.printavo.com/invoices/25148811",
-     "customer": "Winter hoodies (Bart Taylor)",
-     "nickname": "Winter hoodies",
-     "location": "LOCATION 2 (see order) — 3c — same 65",
-     "qty": 65,
-     "colors": 3,
-     "screens": 3,
-     "due": "2026-11-24",
-     "inks": [],
-     "tags": [
-      "VERIFY"
-     ],
-     "noest": true
+     "arrived": "2026-11-30"
     }
    ],
    "flags": [
     [
      "CREW",
-     "Jalen + Corey. ~11.1 press-hrs carded."
+     "Jalen + Spencer. ~10.9 press-hrs carded."
     ],
     [
      "RUN ORDER",
-     "6687 Rebel K9 (5 pcs) → 6676 Redline (6 runs) → 6680 Winter hoodies once the blanks land."
-    ],
-    [
-     "BLANKS LATE",
-     "6680 — blanks ETA Wed 11/25 (SanMar Phoenix Tue 11/24, Reno Wed 11/25). Production date was Tue 11/24."
+     "6680 Winter hoodies (2 runs) → 6676 Redline (6 runs)."
     ],
     [
      "VERIFY",
-     "6680 — no mockup or imprint details. 6687 — ink color on oatmeal. 6676 — NL6210 tees show not ordered; priced 2c, mockups show 1 ink; no sleeve art."
+     "6680 — no mockup or imprint details; 22 Lt Hthr Grey hoodies still show ordered. 6676 — priced 2c, mockups show 1 ink; sleeve art missing."
     ],
     [
      "NOT PRESS",
-     "6676 — 200 Zapped hats + woven patches (embroidery)."
-    ]
-   ]
-  },
-  {
-   "day": "2026-11-26",
-   "rows": [],
-   "flags": [
+     "6676 — 200 Zapped hats + woven patches · customer-supplied Spyder jackets + flannels (embroidery)."
+    ],
     [
-     "CLOSED",
-     "Thanksgiving — shop closed."
+     "SCREEN ROOM",
+     "Wednesday is 6640 Allout — 10 runs, 23 screens — plus 6716. Burn today."
     ]
    ]
   },
   {
-   "day": "2026-11-27",
+   "day": "2026-12-02",
    "rows": [
+    {
+     "id": "6716-lc",
+     "job": "6716",
+     "url": "https://www.printavo.com/invoices/25263339",
+     "customer": "Chad Bean Plumbing",
+     "nickname": "Chad Bean Plumbing",
+     "location": "FRONT LEFT CHEST — Chad Bean Plumbing badge, 1c — 60: 30 NL6210 tees + 20 IND4000 hoodies + 10 DT6105 crews",
+     "qty": 60,
+     "colors": 1,
+     "screens": 1,
+     "img": "6716_mock",
+     "due": "2026-12-02",
+     "inks": [
+      {
+       "n": "Black — Light Olive / Red / Grey Hthr / camo",
+       "hex": "#111111"
+      },
+      {
+       "n": "Ink for BLACK tees + hoodies — not on mockup",
+       "hex": "#BBBCBC"
+      }
+     ],
+     "tags": [
+      "INK SWAP",
+      "VERIFY"
+     ],
+     "noest": true,
+     "alert": "Mockup only shows BLACK ink on Light Olive — 10 Black tees + 5 Black hoodies need a different ink. Confirm.",
+     "note": "Blanks ETA Fri 11/27 — 5 Desert Duck Camo hoodies + 10 DT6105 crews still show ORDERED."
+    },
+    {
+     "id": "6716-back",
+     "job": "6716",
+     "url": "https://www.printavo.com/invoices/25263339",
+     "customer": "Chad Bean Plumbing",
+     "nickname": "Chad Bean Plumbing",
+     "location": "FULL BACK — Chad Bean Plumbing Since 1997, 1c — same 60",
+     "qty": 60,
+     "colors": 1,
+     "screens": 1,
+     "img": "6716_mock",
+     "due": "2026-12-02",
+     "inks": [
+      {
+       "n": "Black — Light Olive / Red / Grey Hthr / camo",
+       "hex": "#111111"
+      },
+      {
+       "n": "Ink for BLACK tees + hoodies — not on mockup",
+       "hex": "#BBBCBC"
+      }
+     ],
+     "tags": [
+      "INK SWAP",
+      "VERIFY"
+     ],
+     "noest": true
+    },
     {
      "id": "6640-ls-lc",
      "job": "6640",
@@ -932,7 +569,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6640_ls_char",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Cool Gray 4",
@@ -961,7 +598,7 @@
      "colors": 3,
      "screens": 3,
      "img": "6640_ls_grey",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Cool Gray 4",
@@ -988,7 +625,7 @@
      "colors": 2,
      "screens": 2,
      "img": "6640_ls_navy",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Cool Gray 4",
@@ -1015,7 +652,7 @@
      "colors": 3,
      "screens": 3,
      "img": "6640_tee_char",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Black",
@@ -1046,7 +683,7 @@
      "colors": 3,
      "screens": 3,
      "img": "6640_tee_card",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Black",
@@ -1077,7 +714,7 @@
      "colors": 1,
      "screens": 1,
      "img": "6640_tee_navy",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [],
      "tags": [
       "VERIFY"
@@ -1095,7 +732,7 @@
      "colors": 3,
      "screens": 3,
      "img": "6640_concrete",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Black",
@@ -1126,7 +763,7 @@
      "colors": 3,
      "screens": 3,
      "img": "6640_concrete",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Black",
@@ -1157,7 +794,7 @@
      "colors": 1,
      "screens": 1,
      "img": "6640_youth_front",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Black",
@@ -1180,7 +817,7 @@
      "colors": 1,
      "screens": 1,
      "img": "6640_youth_back",
-     "due": "2026-11-27",
+     "due": "2026-12-02",
      "inks": [
       {
        "n": "Black",
@@ -1196,44 +833,533 @@
    "flags": [
     [
      "CREW",
-     "Jalen + Corey (same as Mon–Wed unless you change it). ~12.8 press-hrs carded."
+     "Jalen + Spencer. ~14.1 press-hrs carded."
     ],
     [
      "RUN ORDER",
-     "6640 Allout: long sleeves (LC, back, sleeve) → DM108 tees + V-necks (LC, back, location 3) → Allout Concrete (front left, back) → youth (front, back)."
+     "6716 Chad Bean (LC, back) → 6640 Allout: long sleeves → DM108 tees + V-necks → Concrete → youth."
     ],
     [
      "VERIFY",
-     "6640 — blanks not ordered? Color counts are from pricing. Location 3 on the tees is not on the mockup. 145 customer-supplied pieces (Buckle hoodies, Abercrombie, Ariat jackets, L.L. Bean bags) have NO imprint on the order — not carded."
+     "6640 — blanks not ordered? color counts from pricing; location 3 on the tees not on the mockup. 6716 — ink on black garments; 15 pcs still show ordered."
     ],
     [
      "NOT PRESS",
-     "6640 — 276 hats + leather / woven patches."
+     "6716 — 31 hats + sewn leather patches. 6640 — 276 hats + leather / woven patches, customer-supplied jackets / bags / hoodies."
+    ],
+    [
+     "OPEN",
+     "Heaviest day of the week — 6665 Hope Chest already moved to Thursday. The 6640 youth / Concrete runs can float to Thursday morning too."
+    ]
+   ]
+  },
+  {
+   "day": "2026-12-03",
+   "rows": [
+    {
+     "id": "6665-cross",
+     "job": "6665",
+     "url": "https://www.printavo.com/invoices/25117072",
+     "customer": "The Hope Chest — tee samples",
+     "nickname": "Hope Chest",
+     "location": "LOCATION 1 — The HOPE Chest cross — 150 Gildan 64000CVC: 40 Cactus + 40 Steel Blue + 70 Pitch Black",
+     "qty": 150,
+     "colors": 2,
+     "screens": 2,
+     "img": "6665_cross",
+     "due": "2026-12-02",
+     "inks": [
+      {
+       "n": "Black — Cactus / Steel Blue (verse)",
+       "hex": "#111111"
+      },
+      {
+       "n": "Light grey (cross) — confirm",
+       "hex": "#BBBCBC"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true,
+     "alert": "BLANKS NOT ORDERED? No goods status or ETA. Order has no placements — which art is front / back is not stated. Priced 2c each; art reads 1 ink. Verse is black art — needs another ink on Pitch Black."
+    },
+    {
+     "id": "6665-verse",
+     "job": "6665",
+     "url": "https://www.printavo.com/invoices/25117072",
+     "customer": "The Hope Chest — tee samples",
+     "nickname": "Hope Chest",
+     "location": "LOCATION 2 — Romans 15:13 verse — same 150",
+     "qty": 150,
+     "colors": 2,
+     "screens": 2,
+     "img": "6665_verse",
+     "due": "2026-12-02",
+     "inks": [
+      {
+       "n": "Black — Cactus / Steel Blue (verse)",
+       "hex": "#111111"
+      },
+      {
+       "n": "Light grey (cross) — confirm",
+       "hex": "#BBBCBC"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6661-i15-lc",
+     "job": "6661",
+     "url": "https://www.printavo.com/invoices/25115834",
+     "customer": "PCH Development + I-15 Concrete",
+     "nickname": "PCH & I-15",
+     "location": "FRONT LEFT CHEST — I-15 Concrete shield, 4c — 53: 22 DM108 Deep Royal Fleck + 22 DM108 Black + 9 Gildan 18500 Black hoodies",
+     "qty": 53,
+     "colors": 4,
+     "screens": 4,
+     "img": "6661_i15",
+     "due": "2026-12-03",
+     "inks": [
+      {
+       "n": "Red",
+       "hex": "#C8102E"
+      },
+      {
+       "n": "Black",
+       "hex": "#111111"
+      },
+      {
+       "n": "White",
+       "hex": "#FFFFFF"
+      },
+      {
+       "n": "Grey",
+       "hex": "#97999B"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true,
+     "alert": "BLANKS NOT ORDERED? No goods status or ETA. Mockup shows Light Heather Grey + Black — order says Deep Royal Fleck + Black. Color counts are from pricing (4c).",
+     "note": "Two logos on this job: I-15 Concrete (53 pcs) and PCH Development (74 pcs)."
+    },
+    {
+     "id": "6661-i15-back",
+     "job": "6661",
+     "url": "https://www.printavo.com/invoices/25115834",
+     "customer": "PCH Development + I-15 Concrete",
+     "nickname": "PCH & I-15",
+     "location": "FULL BACK — I-15 Concrete shield, 4c — same 53",
+     "qty": 53,
+     "colors": 4,
+     "screens": 4,
+     "img": "6661_i15",
+     "due": "2026-12-03",
+     "inks": [
+      {
+       "n": "Red",
+       "hex": "#C8102E"
+      },
+      {
+       "n": "Black",
+       "hex": "#111111"
+      },
+      {
+       "n": "White",
+       "hex": "#FFFFFF"
+      },
+      {
+       "n": "Grey",
+       "hex": "#97999B"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6661-pch-lc",
+     "job": "6661",
+     "url": "https://www.printavo.com/invoices/25115834",
+     "customer": "PCH Development + I-15 Concrete",
+     "nickname": "PCH & I-15",
+     "location": "FRONT LEFT CHEST — PCH Development, 4c — 74: 42 DM130 (21 Classic Red + 21 Black) + 7 DM130L + 4 DT1311 + 13 polos + 8 ST581 1/4-zips",
+     "qty": 74,
+     "colors": 4,
+     "screens": 4,
+     "img": "6661_pch",
+     "due": "2026-12-03",
+     "inks": [
+      {
+       "n": "White",
+       "hex": "#FFFFFF"
+      },
+      {
+       "n": "Royal blue",
+       "hex": "#1F4FBF"
+      },
+      {
+       "n": "Purple",
+       "hex": "#5B3FA0"
+      },
+      {
+       "n": "Black",
+       "hex": "#111111"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6661-pch-back",
+     "job": "6661",
+     "url": "https://www.printavo.com/invoices/25115834",
+     "customer": "PCH Development + I-15 Concrete",
+     "nickname": "PCH & I-15",
+     "location": "FULL BACK — PCH Development \"building 'em better\", 4c — 42 DM130 ONLY: 21 Classic Red + 21 Black",
+     "qty": 42,
+     "colors": 4,
+     "screens": 4,
+     "img": "6661_pch",
+     "due": "2026-12-03",
+     "inks": [
+      {
+       "n": "White",
+       "hex": "#FFFFFF"
+      },
+      {
+       "n": "Royal blue",
+       "hex": "#1F4FBF"
+      },
+      {
+       "n": "Purple",
+       "hex": "#5B3FA0"
+      },
+      {
+       "n": "Black",
+       "hex": "#111111"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6701-front",
+     "job": "6701",
+     "url": "https://www.printavo.com/invoices/25224470",
+     "customer": "Wife's Apparel (split from 6664)",
+     "nickname": "Wife's Apparel",
+     "location": "FRONT — 4c — 4 Bella+Canvas BC4711 Dust crews (all M)",
+     "qty": 4,
+     "colors": 4,
+     "screens": 4,
+     "due": "2026-12-03",
+     "inks": [],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true,
+     "alert": "HOLD — BLANKS NOT ORDERED: Dust M is sold out everywhere.",
+     "note": "NO MOCKUP IN PRINTAVO — split from 6664, art on that order."
+    },
+    {
+     "id": "6701-back",
+     "job": "6701",
+     "url": "https://www.printavo.com/invoices/25224470",
+     "customer": "Wife's Apparel (split from 6664)",
+     "nickname": "Wife's Apparel",
+     "location": "BACK — 4c — same 4",
+     "qty": 4,
+     "colors": 4,
+     "screens": 4,
+     "due": "2026-12-03",
+     "inks": [],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6720-lc",
+     "job": "6720",
+     "url": "https://www.printavo.com/invoices/25267509",
+     "customer": "XD Roofing — backorder from 6611",
+     "nickname": "XD Roofing backorder",
+     "location": "FRONT LEFT CHEST — XD Roofing, 1c SOLID ink — 6 IND4000 Darkwood Tree Camo (all XL)",
+     "qty": 6,
+     "colors": 1,
+     "screens": 1,
+     "img": "6720_xd",
+     "due": "2026-12-03",
+     "inks": [
+      {
+       "n": "Light grey — solid ink (match 6611)",
+       "hex": "#BBBCBC"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true,
+     "alert": "HOLD — BLANKS NOT ORDERED: IND4000 Darkwood Tree Camo XL is out of stock.",
+     "note": "Backorder from 6611 — same screens, hoodies get the SOLID logos."
+    },
+    {
+     "id": "6720-sleeve",
+     "job": "6720",
+     "url": "https://www.printavo.com/invoices/25267509",
+     "customer": "XD Roofing — backorder from 6611",
+     "nickname": "XD Roofing backorder",
+     "location": "RIGHT SLEEVE — XD ROOFING vertical, 1c SOLID ink — same 6",
+     "qty": 6,
+     "colors": 1,
+     "screens": 1,
+     "img": "6720_xd",
+     "due": "2026-12-03",
+     "inks": [
+      {
+       "n": "Light grey — solid ink (match 6611)",
+       "hex": "#BBBCBC"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6720-back",
+     "job": "6720",
+     "url": "https://www.printavo.com/invoices/25267509",
+     "customer": "XD Roofing — backorder from 6611",
+     "nickname": "XD Roofing backorder",
+     "location": "FULL BACK — XD Roofing, 1c SOLID ink — same 6",
+     "qty": 6,
+     "colors": 1,
+     "screens": 1,
+     "img": "6720_xd",
+     "due": "2026-12-03",
+     "inks": [
+      {
+       "n": "Light grey — solid ink (match 6611)",
+       "hex": "#BBBCBC"
+      }
+     ],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6733-logo1-front",
+     "job": "6733",
+     "url": "https://www.printavo.com/invoices/25321617",
+     "customer": "Christmas 2026 order",
+     "nickname": "Christmas 2026",
+     "location": "FRONT — Logo #1, 2c — 27: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + ~10 CUST-SUPPLIED long sleeves",
+     "qty": 27,
+     "colors": 2,
+     "screens": 2,
+     "due": "2026-12-03",
+     "inks": [],
+     "tags": [
+      "VERIFY",
+      "CUST-SUPPLIED"
+     ],
+     "noest": true,
+     "alert": "ART NOT IN — 2c front / 2c back is a placeholder. Blanks not ordered. Customer-supplied long sleeve count (10) is an estimate.",
+     "note": "NO MOCKUP IN PRINTAVO. Logo #1 = hoodies + supplied long sleeves; Logo #2 = DM132 long sleeves."
+    },
+    {
+     "id": "6733-logo1-back",
+     "job": "6733",
+     "url": "https://www.printavo.com/invoices/25321617",
+     "customer": "Christmas 2026 order",
+     "nickname": "Christmas 2026",
+     "location": "BACK — Logo #1, 2c — same 27",
+     "qty": 27,
+     "colors": 2,
+     "screens": 2,
+     "due": "2026-12-03",
+     "inks": [],
+     "tags": [
+      "VERIFY",
+      "CUST-SUPPLIED"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6733-logo2-front",
+     "job": "6733",
+     "url": "https://www.printavo.com/invoices/25321617",
+     "customer": "Christmas 2026 order",
+     "nickname": "Christmas 2026",
+     "location": "FRONT — Logo #2, 2c — 38 DM132 long sleeves: 19 Black Frost + 19 Red Frost",
+     "qty": 38,
+     "colors": 2,
+     "screens": 2,
+     "due": "2026-12-03",
+     "inks": [],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    },
+    {
+     "id": "6733-logo2-back",
+     "job": "6733",
+     "url": "https://www.printavo.com/invoices/25321617",
+     "customer": "Christmas 2026 order",
+     "nickname": "Christmas 2026",
+     "location": "BACK — Logo #2, 2c — same 38",
+     "qty": 38,
+     "colors": 2,
+     "screens": 2,
+     "due": "2026-12-03",
+     "inks": [],
+     "tags": [
+      "VERIFY"
+     ],
+     "noest": true
+    }
+   ],
+   "flags": [
+    [
+     "CREW",
+     "Jalen + Spencer + Corey. ~14.1 press-hrs carded."
+    ],
+    [
+     "RUN ORDER",
+     "6665 Hope Chest (moved from Wed, 2 runs) → 6661 I-15 (LC, back) → 6661 PCH (LC, back) → 6701 → 6720 XD Roofing → 6733 Christmas (4 runs)."
+    ],
+    [
+     "BLANKS LATE",
+     "6701 — 4 Dust M crews sold out, not ordered. 6720 — Darkwood Tree Camo XL out of stock, not ordered. 6733 — nothing ordered yet."
+    ],
+    [
+     "VERIFY",
+     "6665 — blanks not ordered? no placements on the order, ink for Pitch Black. 6661 — blanks not ordered? garment colors don't match the mockup; 8 ST581 1/4-zips carded LEFT CHEST ONLY (order doesn't say); womens + polos are LC only. 6733 — art not in, color counts are placeholders, supplied counts are estimates."
+    ],
+    [
+     "COUNT IN",
+     "6733 — customer-supplied long sleeves (~10)."
+    ],
+    [
+     "NOT PRESS",
+     "6720 — 6 Smoke Blue 112 hats (embroidery). 6733 — vests (embroidery), Frost Buddy (laser), chairs + blankets (TBD)."
+    ]
+   ]
+  },
+  {
+   "day": "2026-12-04",
+   "rows": [
+    {
+     "id": "6711-lc",
+     "job": "6711",
+     "url": "https://www.printavo.com/invoices/25249676",
+     "customer": "Larsen Plumbing (Lattitude) — CUST-SUPPLIED",
+     "nickname": "Larsen Plumbing",
+     "location": "LEFT CHEST 3.5\" — Larsen Plumbing 30 Year, INK SWAP, 4 screens — 281: 62 Carhartt CT100614 zips + 4 LNEA141 + 91 NL8211 thermals (navy) + 62 Maroon + 62 Black PC55LS",
+     "qty": 281,
+     "colors": 2,
+     "screens": 4,
+     "due": "2026-12-04",
+     "inks": [
+      {
+       "n": "Tan / brown — navy garments (157) — pick from art",
+       "hex": "#A39680"
+      },
+      {
+       "n": "Gray — Maroon + Black PC55LS (124) — pick from art",
+       "hex": "#97999B"
+      }
+     ],
+     "tags": [
+      "CUST-SUPPLIED",
+      "INK SWAP",
+      "PRESS CHECK",
+      "VERIFY"
+     ],
+     "noest": true,
+     "alert": "30 YEAR ART IS NOT ON THE ORDER — the mockups attached are a different Larsen PO. Full back size is TBD. Photo proof required before the run.",
+     "note": "Customer-supplied — count in. Tan/brown on navy, gray on maroon + black; ink colors picked from the art."
+    },
+    {
+     "id": "6711-back",
+     "job": "6711",
+     "url": "https://www.printavo.com/invoices/25249676",
+     "customer": "Larsen Plumbing (Lattitude) — CUST-SUPPLIED",
+     "nickname": "Larsen Plumbing",
+     "location": "FULL BACK — Larsen Plumbing 30 Year, INK SWAP, 4 screens — SIZE TBD — same 281",
+     "qty": 281,
+     "colors": 2,
+     "screens": 4,
+     "due": "2026-12-04",
+     "inks": [
+      {
+       "n": "Tan / brown — navy garments (157) — pick from art",
+       "hex": "#A39680"
+      },
+      {
+       "n": "Gray — Maroon + Black PC55LS (124) — pick from art",
+       "hex": "#97999B"
+      }
+     ],
+     "tags": [
+      "CUST-SUPPLIED",
+      "INK SWAP",
+      "PRESS CHECK",
+      "VERIFY"
+     ],
+     "noest": true
+    }
+   ],
+   "flags": [
+    [
+     "CREW",
+     "Jalen + Spencer + Corey. ~7.7 press-hrs carded."
+    ],
+    [
+     "RUN ORDER",
+     "6711 Larsen Plumbing — left chest, then full back. Navy garments first (tan/brown), then maroon + black (gray)."
+    ],
+    [
+     "COUNT IN",
+     "6711 — all 281 customer-supplied: Carhartt zips, New Era, Next Level thermals, PC55LS."
+    ],
+    [
+     "PRESS CHECK",
+     "6711 — digital photo proof required."
+    ],
+    [
+     "VERIFY",
+     "6711 — 30 Year art not on the order; full back size TBD; 4 screens per location, inks from the art. Order also carries 300 placeholder pcs — real count is 281."
+    ],
+    [
+     "SCREEN ROOM",
+     "8 screens for 6711 — burn Thursday once the art lands."
     ]
    ]
   },
   {
    "day": "extra",
+   "label": "Extra cards",
    "rows": [],
-   "flags": [],
-   "label": "Extra cards"
+   "flags": []
   }
  ],
  "img": {
-  "6599_all": "/data/mocks/2026-11-23/6599_all.jpg",
-  "6527_blue": "/data/mocks/2026-11-23/6527_blue.jpg",
-  "6527_char": "/data/mocks/2026-11-23/6527_char.jpg",
-  "6527_russet": "/data/mocks/2026-11-23/6527_russet.jpg",
-  "6527_tan": "/data/mocks/2026-11-23/6527_tan.jpg",
-  "6527_bay": "/data/mocks/2026-11-23/6527_bay.jpg",
-  "6527_white": "/data/mocks/2026-11-23/6527_white.jpg",
-  "6527_espresso": "/data/mocks/2026-11-23/6527_espresso.jpg",
-  "6626_mock": "/data/mocks/2026-11-23/6626_mock.jpg",
   "6658_mock": "/data/mocks/2026-11-16/6658_mock.jpg",
-  "6656_mock": "/data/mocks/2026-11-16/6656_mock.jpg",
-  "6675_construction": "/data/mocks/2026-11-23/6675_construction.jpg",
-  "6675_concrete": "/data/mocks/2026-11-23/6675_concrete.jpg",
-  "6683_mock": "/data/mocks/2026-11-23/6683_mock.jpg",
   "6687_mock": "/data/mocks/2026-11-23/6687_mock.jpg",
   "6676_brown": "/data/mocks/2026-11-23/6676_brown.jpg",
   "6676_blackorange": "/data/mocks/2026-11-23/6676_blackorange.jpg",
@@ -1247,6 +1373,15 @@
   "6640_tee_navy": "/data/mocks/2026-11-23/6640_tee_navy.jpg",
   "6640_concrete": "/data/mocks/2026-11-23/6640_concrete.jpg",
   "6640_youth_front": "/data/mocks/2026-11-23/6640_youth_front.jpg",
-  "6640_youth_back": "/data/mocks/2026-11-23/6640_youth_back.jpg"
+  "6640_youth_back": "/data/mocks/2026-11-23/6640_youth_back.jpg",
+  "6704_tee": "/data/mocks/2026-11-30/6704_tee.jpg",
+  "6704_ls": "/data/mocks/2026-11-30/6704_ls.jpg",
+  "6704_pant": "/data/mocks/2026-11-30/6704_pant.jpg",
+  "6716_mock": "/data/mocks/2026-11-30/6716_mock.jpg",
+  "6665_cross": "/data/mocks/2026-11-30/6665_cross.jpg",
+  "6665_verse": "/data/mocks/2026-11-30/6665_verse.jpg",
+  "6661_i15": "/data/mocks/2026-11-30/6661_i15.jpg",
+  "6661_pch": "/data/mocks/2026-11-30/6661_pch.jpg",
+  "6720_xd": "/data/mocks/2026-11-30/6720_xd.jpg"
  }
 }
