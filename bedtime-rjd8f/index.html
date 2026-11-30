@@ -91,6 +91,15 @@ details[open] summary::after{content:"–"}
 .counter span{font-weight:700;color:var(--muted);font-size:14px;padding-left:4px}
 .counter strong{font-size:22px;min-width:28px;text-align:center}
 .ctr{border:0;background:var(--soft);color:var(--ink);font:inherit;font-size:22px;font-weight:800;width:44px;height:44px;border-radius:10px}
+.food h3{font-size:13px;font-weight:800;color:var(--muted);margin:14px 0 4px}
+.food ul{list-style:none;margin:0;padding:0}
+.food li{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.food li button.tick{width:30px;height:30px;border-radius:8px;border:2px solid var(--line);background:transparent;color:var(--accent-ink);font-size:18px;font-weight:800;flex:0 0 auto;padding:0;line-height:1}
+.food li.done button.tick{background:var(--accent);border-color:var(--accent)}
+.food li.done .n{text-decoration:line-through;color:var(--muted)}
+.food li .n{flex:1}
+.food li .avoid{font-size:12px;color:var(--warn);font-weight:700}
+.food li .x{border:0;background:transparent;color:var(--muted);font-size:18px;padding:4px 8px}
 .hide{display:none}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
@@ -209,6 +218,18 @@ details[open] summary::after{content:"–"}
 </section>
 
 <section>
+  <details id="foodBox">
+    <summary>Foods tried <span id="foodCount" style="font-weight:600;font-size:13px"></span></summary>
+    <div class="flag" style="margin:6px 0 10px">No rice or oats until the allergist clears them. New foods one at a time, mornings, a few days apart.</div>
+    <div class="row">
+      <label class="f" style="flex:2 1 0">Add a food not on the list<input type="text" id="foodText" placeholder="e.g. mashed potatoes with garlic"></label>
+      <button class="add" id="addFood">Add</button>
+    </div>
+    <div id="foodList" style="margin-top:10px"></div>
+  </details>
+</section>
+
+<section>
   <details id="histBox">
     <summary>Past days</summary>
     <ul class="hist" id="hist"></ul>
@@ -287,6 +308,7 @@ details[open] summary::after{content:"–"}
     loadLocal();
     await pull();
     loadHistory();
+    foodsInit();
     pollTimer = setInterval(pull, 15000);
     document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) pull(); });
   }
@@ -315,6 +337,71 @@ details[open] summary::after{content:"–"}
     key=k; day=Object.assign(blank(), JSON.parse(JSON.stringify(d))); $("dayTitle").textContent = (k===todayKey()?"Today":niceDate(k)); render();
     if(k!==todayKey()){ const b=document.createElement("button"); b.className="add"; b.textContent="Back to today"; b.style.marginTop="10px"; b.onclick=()=>location.reload(); $("histBox").appendChild(b); }
     window.scrollTo({top:0});
+  }
+
+  // ---------- foods (shared list, not per-day) ----------
+  const FOODS = [
+    ["Fruit", ["Banana","Avocado","Apple (sauce or steamed)","Apple and blueberry sauce","Pear","Peach","Mango","Blueberries","Strawberries","Raspberries","Prunes","Plum","Apricot","Cantaloupe","Watermelon","Kiwi","Papaya","Cherries","Orange / mandarin","Pineapple","Grapes (quartered)"]],
+    ["Vegetables", ["Sweet potato","Butternut squash","Carrot","Peas","Green beans","Broccoli","Cauliflower","Zucchini","Spinach","Pumpkin","Mashed potatoes","Beets","Asparagus","Bell pepper","Cucumber","Tomato","Corn","Mushrooms","Kale","Eggplant","Edamame"]],
+    ["Proteins", ["Steak / beef","Beef and gravy","Chicken","Turkey","Pork","Lamb","Salmon","Cod or other white fish","Tuna (light, limited)","Shrimp","Egg (whole, well cooked)","Tofu","Black beans","Chickpeas / hummus","Lentils","Kidney beans","White beans"]],
+    ["Grains & starches", ["Wheat (toast strips, pasta)","Barley","Quinoa","Oats","Rice","Millet","Couscous","Pancake / waffle (low sugar)","Teething crackers","Cornmeal / polenta"]],
+    ["Dairy", ["Whole-milk yogurt","Cottage cheese","Cheddar cheese","Mozzarella","Ricotta","Butter","Cream cheese"]],
+    ["Nuts & seeds (thinned, never whole)", ["Peanut butter (thinned)","Almond butter (thinned)","Cashew butter (thinned)","Walnut (ground)","Sesame / tahini","Sunflower seed butter","Chia","Flax (ground)"]],
+    ["Herbs & spices", ["Garlic","Cinnamon","Cumin","Paprika","Oregano","Basil","Dill","Turmeric","Ginger","Black pepper","Nutmeg"]],
+    ["Mixed & other", ["Chicken soup (low sodium)","Olive oil","Coconut milk / yogurt","Smoothie (fruit + yogurt)","Mild cheese sauce"]]
+  ];
+  const AVOID = new Set(["Rice","Oats"]);
+  const SEED = ["Mashed potatoes","Steak / beef","Garlic","Banana","Mango","Avocado","Apple (sauce or steamed)","Apple and blueberry sauce","Beef and gravy","Butternut squash","Prunes"];
+  const foodKey = n => n.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+  let foods = {tried:{}, custom:[], seeded:false};
+  const FLS = "bedtime-foods";
+  function foodsSeed(){ if(foods.seeded) return false; SEED.forEach(n=>{ foods.tried[foodKey(n)]=true; }); foods.seeded=true; return true; }
+  function foodsLoadLocal(){ try{ const f=JSON.parse(localStorage.getItem(FLS)||"null"); if(f) foods=Object.assign({tried:{},custom:[],seeded:false}, f); }catch(e){} }
+  function foodsSave(){
+    try{ localStorage.setItem(FLS, JSON.stringify(foods)); }catch(e){}
+    const snap=JSON.parse(JSON.stringify(foods));
+    api("PUT","/day/foods", snap).catch(()=>{ setStatus("Couldn’t sync foods; saved on this phone."); });
+    renderFoods();
+  }
+  function renderFoods(){
+    const box=$("foodList"); box.innerHTML=""; box.className="food";
+    let total=0, done=0;
+    const groups = FOODS.map(([g,items])=>[g, items.slice()]);
+    if(foods.custom.length) groups.push(["Added by you", foods.custom.slice()]);
+    groups.forEach(([g,items])=>{
+      const h=document.createElement("h3"); h.textContent=g; box.appendChild(h);
+      const ul=document.createElement("ul");
+      items.forEach(name=>{
+        const k=foodKey(name); const v=foods.tried[k]; const isDone=!!v; total++; if(isDone) done++;
+        const li=document.createElement("li"); if(isDone) li.className="done";
+        const b=document.createElement("button"); b.className="tick"; b.setAttribute("aria-label",(isDone?"Unmark ":"Mark tried: ")+name); b.textContent=isDone?"\u2713":"";
+        b.onclick=()=>{ if(isDone) delete foods.tried[k]; else foods.tried[k]=todayKey(); foodsSave(); };
+        const n=document.createElement("span"); n.className="n"; n.textContent=name + (isDone && v!==true ? "  \u00b7 "+niceDate(v) : "");
+        li.appendChild(b); li.appendChild(n);
+        if(AVOID.has(name)){ const a=document.createElement("span"); a.className="avoid"; a.textContent="avoid for now"; li.appendChild(a); }
+        if(g==="Added by you"){ const x=document.createElement("button"); x.className="x"; x.textContent="\u00d7"; x.setAttribute("aria-label","Remove "+name); x.onclick=()=>{ foods.custom=foods.custom.filter(c=>c!==name); delete foods.tried[k]; foodsSave(); }; li.appendChild(x); }
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+    });
+    $("foodCount").textContent = "\u00b7 "+done+" of "+total;
+  }
+  $("addFood").onclick=()=>{
+    const t=$("foodText").value.trim(); if(!t) return;
+    const k=foodKey(t);
+    const existing = FOODS.flatMap(x=>x[1]).concat(foods.custom).find(n=>foodKey(n)===k);
+    if(!existing) foods.custom.push(t);
+    foods.tried[k]=todayKey();
+    $("foodText").value=""; foodsSave();
+  };
+  async function foodsInit(){
+    foodsLoadLocal();
+    try{
+      const r = await api("GET","/day/foods");
+      if(r && r.data){ foods=Object.assign({tried:{},custom:[],seeded:false}, r.data); }
+    }catch(e){}
+    if(foodsSeed()){ foodsSave(); } else { try{ localStorage.setItem(FLS, JSON.stringify(foods)); }catch(e){} renderFoods(); }
+    setInterval(async ()=>{ try{ const r=await api("GET","/day/foods"); if(r&&r.data){ const j=JSON.stringify(r.data); if(j!==JSON.stringify(foods)){ foods=Object.assign({tried:{},custom:[],seeded:false}, r.data); renderFoods(); } } }catch(e){} }, 30000);
   }
 
   // ---------- the calculator ----------
