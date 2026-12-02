@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "week": "2026-11-30",
- "generatedAt": "2026-11-30T14:35:37+00:00",
+ "generatedAt": "2026-12-02T15:14:09+00:00",
  "source": "Weekly press board and verified Printavo order sizes",
  "days": [
   {
@@ -6539,6 +6539,1882 @@
     }
    ],
    "image": "/data/mocks/2026-11-23/6640_youth_back.jpg"
+  },
+  {
+   "id": "6724-lc",
+   "job": "6724",
+   "runId": "25290470:6724-lc",
+   "batchKeys": [
+    "25290470:54113792"
+   ],
+   "customer": "ACAD — long sleeves",
+   "location": "FRONT LEFT CHEST — ACAD logo, 3c INK SWAP — 178 long sleeves: 45 DT109 Hthr Olive + 45 PC54LS Maroon + 40 womens LPC54LS (20 Aquatic Blue + 20 Candy Pink) + 48 YOUTH PC54YLS",
+   "locationLabel": "Front Left Chest",
+   "day": "2026-12-02",
+   "expected": 178,
+   "scheduleSignature": "[\"6724\",\"FRONT LEFT CHEST — ACAD logo, 3c INK SWAP — 178 long sleeves: 45 DT109 Hthr Olive + 45 PC54LS Maroon + 40 womens LPC54LS (20 Aquatic Blue + 20 Candy Pink) + 48 YOUTH PC54YLS\",178]",
+   "note": "Added Wed 12/2. Blanks are in. 48 youth pieces — small platens. 4 locations: left chest, full back, both sleeves.",
+   "image": "/data/mocks/2026-11-30/6724_frontback.jpg",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
+    {
+     "id": "54113792:112589660",
+     "style": "DT109",
+     "color": "Heathered Olive",
+     "lineItemIds": [
+      "112589660"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589660:M",
+       "label": "M",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_m",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589660:L",
+       "label": "L",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_l",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589660:XL",
+       "label": "XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_xl",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589659",
+     "style": "DT109",
+     "color": "Heathered Olive",
+     "lineItemIds": [
+      "112589659"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589659:2XL",
+       "label": "2XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589659",
+         "size": "size_2xl",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589659:3XL",
+       "label": "3XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112589659",
+         "size": "size_3xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589661",
+     "style": "PC54LS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112589661"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589661:M",
+       "label": "M",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_m",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589661:L",
+       "label": "L",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_l",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589661:XL",
+       "label": "XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_xl",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589662",
+     "style": "PC54LS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112589662"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589662:2XL",
+       "label": "2XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589662",
+         "size": "size_2xl",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589662:3XL",
+       "label": "3XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112589662",
+         "size": "size_3xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594291",
+     "style": "LPC54LS",
+     "color": "Aquatic Blue",
+     "lineItemIds": [
+      "112594291"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594291:S",
+       "label": "S",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_s",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594292",
+     "style": "LPC54LS",
+     "color": "Candy Pink",
+     "lineItemIds": [
+      "112594292"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594292:S",
+       "label": "S",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_s",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594293",
+     "style": "PC54YLS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112594293"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594293:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594294",
+     "style": "PC54YLS",
+     "color": "Dark Green",
+     "lineItemIds": [
+      "112594294"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594294:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594295",
+     "style": "PC54YLS",
+     "color": "Team Purple",
+     "lineItemIds": [
+      "112594295"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594295:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6724-back",
+   "job": "6724",
+   "runId": "25290470:6724-back",
+   "batchKeys": [
+    "25290470:54113792"
+   ],
+   "customer": "ACAD — long sleeves",
+   "location": "FULL BACK — ACAD logo, 3c INK SWAP — same 178",
+   "locationLabel": "Full Back",
+   "day": "2026-12-02",
+   "expected": 178,
+   "scheduleSignature": "[\"6724\",\"FULL BACK — ACAD logo, 3c INK SWAP — same 178\",178]",
+   "note": "Added Wed 12/2. Blanks are in. 48 youth pieces — small platens. 4 locations: left chest, full back, both sleeves.",
+   "image": "/data/mocks/2026-11-30/6724_frontback.jpg",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
+    {
+     "id": "54113792:112589660",
+     "style": "DT109",
+     "color": "Heathered Olive",
+     "lineItemIds": [
+      "112589660"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589660:M",
+       "label": "M",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_m",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589660:L",
+       "label": "L",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_l",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589660:XL",
+       "label": "XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_xl",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589659",
+     "style": "DT109",
+     "color": "Heathered Olive",
+     "lineItemIds": [
+      "112589659"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589659:2XL",
+       "label": "2XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589659",
+         "size": "size_2xl",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589659:3XL",
+       "label": "3XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112589659",
+         "size": "size_3xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589661",
+     "style": "PC54LS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112589661"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589661:M",
+       "label": "M",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_m",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589661:L",
+       "label": "L",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_l",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589661:XL",
+       "label": "XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_xl",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589662",
+     "style": "PC54LS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112589662"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589662:2XL",
+       "label": "2XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589662",
+         "size": "size_2xl",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589662:3XL",
+       "label": "3XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112589662",
+         "size": "size_3xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594291",
+     "style": "LPC54LS",
+     "color": "Aquatic Blue",
+     "lineItemIds": [
+      "112594291"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594291:S",
+       "label": "S",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_s",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594292",
+     "style": "LPC54LS",
+     "color": "Candy Pink",
+     "lineItemIds": [
+      "112594292"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594292:S",
+       "label": "S",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_s",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594293",
+     "style": "PC54YLS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112594293"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594293:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594294",
+     "style": "PC54YLS",
+     "color": "Dark Green",
+     "lineItemIds": [
+      "112594294"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594294:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594295",
+     "style": "PC54YLS",
+     "color": "Team Purple",
+     "lineItemIds": [
+      "112594295"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594295:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6724-lsleeve",
+   "job": "6724",
+   "runId": "25290470:6724-lsleeve",
+   "batchKeys": [
+    "25290470:54113792"
+   ],
+   "customer": "ACAD — long sleeves",
+   "location": "LEFT SLEEVE — US flag, WHITE — same 178",
+   "locationLabel": "Left Sleeve",
+   "day": "2026-12-02",
+   "expected": 178,
+   "scheduleSignature": "[\"6724\",\"LEFT SLEEVE — US flag, WHITE — same 178\",178]",
+   "note": "Added Wed 12/2. Blanks are in. 48 youth pieces — small platens. 4 locations: left chest, full back, both sleeves.",
+   "image": "/data/mocks/2026-11-30/6724_sleeves_green.jpg",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
+    {
+     "id": "54113792:112589660",
+     "style": "DT109",
+     "color": "Heathered Olive",
+     "lineItemIds": [
+      "112589660"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589660:M",
+       "label": "M",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_m",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589660:L",
+       "label": "L",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_l",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589660:XL",
+       "label": "XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_xl",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589659",
+     "style": "DT109",
+     "color": "Heathered Olive",
+     "lineItemIds": [
+      "112589659"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589659:2XL",
+       "label": "2XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589659",
+         "size": "size_2xl",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589659:3XL",
+       "label": "3XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112589659",
+         "size": "size_3xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589661",
+     "style": "PC54LS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112589661"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589661:M",
+       "label": "M",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_m",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589661:L",
+       "label": "L",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_l",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589661:XL",
+       "label": "XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_xl",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589662",
+     "style": "PC54LS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112589662"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589662:2XL",
+       "label": "2XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589662",
+         "size": "size_2xl",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589662:3XL",
+       "label": "3XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112589662",
+         "size": "size_3xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594291",
+     "style": "LPC54LS",
+     "color": "Aquatic Blue",
+     "lineItemIds": [
+      "112594291"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594291:S",
+       "label": "S",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_s",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594292",
+     "style": "LPC54LS",
+     "color": "Candy Pink",
+     "lineItemIds": [
+      "112594292"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594292:S",
+       "label": "S",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_s",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594293",
+     "style": "PC54YLS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112594293"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594293:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594294",
+     "style": "PC54YLS",
+     "color": "Dark Green",
+     "lineItemIds": [
+      "112594294"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594294:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594295",
+     "style": "PC54YLS",
+     "color": "Team Purple",
+     "lineItemIds": [
+      "112594295"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594295:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6724-rsleeve",
+   "job": "6724",
+   "runId": "25290470:6724-rsleeve",
+   "batchKeys": [
+    "25290470:54113792"
+   ],
+   "customer": "ACAD — long sleeves",
+   "location": "RIGHT SLEEVE — ADVANCED vertical, WHITE — same 178",
+   "locationLabel": "Right Sleeve",
+   "day": "2026-12-02",
+   "expected": 178,
+   "scheduleSignature": "[\"6724\",\"RIGHT SLEEVE — ADVANCED vertical, WHITE — same 178\",178]",
+   "note": "Added Wed 12/2. Blanks are in. 48 youth pieces — small platens. 4 locations: left chest, full back, both sleeves.",
+   "image": "/data/mocks/2026-11-30/6724_sleeves_pink.jpg",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
+    {
+     "id": "54113792:112589660",
+     "style": "DT109",
+     "color": "Heathered Olive",
+     "lineItemIds": [
+      "112589660"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589660:M",
+       "label": "M",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_m",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589660:L",
+       "label": "L",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_l",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589660:XL",
+       "label": "XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589660",
+         "size": "size_xl",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589659",
+     "style": "DT109",
+     "color": "Heathered Olive",
+     "lineItemIds": [
+      "112589659"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589659:2XL",
+       "label": "2XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589659",
+         "size": "size_2xl",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589659:3XL",
+       "label": "3XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112589659",
+         "size": "size_3xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589661",
+     "style": "PC54LS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112589661"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589661:M",
+       "label": "M",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_m",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589661:L",
+       "label": "L",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_l",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589661:XL",
+       "label": "XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589661",
+         "size": "size_xl",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112589662",
+     "style": "PC54LS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112589662"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112589662:2XL",
+       "label": "2XL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112589662",
+         "size": "size_2xl",
+         "expected": 10
+        }
+       ]
+      },
+      {
+       "id": "54113792:112589662:3XL",
+       "label": "3XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112589662",
+         "size": "size_3xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594291",
+     "style": "LPC54LS",
+     "color": "Aquatic Blue",
+     "lineItemIds": [
+      "112594291"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594291:S",
+       "label": "S",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_s",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594291:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594291",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594292",
+     "style": "LPC54LS",
+     "color": "Candy Pink",
+     "lineItemIds": [
+      "112594292"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594292:S",
+       "label": "S",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_s",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594292:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594292",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594293",
+     "style": "PC54YLS",
+     "color": "Athletic Maroon",
+     "lineItemIds": [
+      "112594293"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594293:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594293:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594293",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594294",
+     "style": "PC54YLS",
+     "color": "Dark Green",
+     "lineItemIds": [
+      "112594294"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594294:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594294:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594294",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54113792:112594295",
+     "style": "PC54YLS",
+     "color": "Team Purple",
+     "lineItemIds": [
+      "112594295"
+     ],
+     "sizes": [
+      {
+       "id": "54113792:112594295:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:M",
+       "label": "M",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_m",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:L",
+       "label": "L",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_l",
+         "expected": 5
+        }
+       ]
+      },
+      {
+       "id": "54113792:112594295:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112594295",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "6665-cross",
