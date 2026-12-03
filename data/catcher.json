@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "week": "2026-11-30",
- "generatedAt": "2026-12-02T15:14:09+00:00",
+ "generatedAt": "2026-12-03T17:47:08+00:00",
  "source": "Weekly press board and verified Printavo order sizes",
  "days": [
   {
@@ -10044,329 +10044,137 @@
    "image": "/data/mocks/2026-11-30/6720_xd.jpg"
   },
   {
-   "id": "6733-logo1-front",
+   "id": "6733-front",
    "job": "6733",
-   "runId": "25321617:6733-logo1-front",
+   "runId": "25321617:6733-front",
    "batchKeys": [
-    "25321617:54171149"
-   ],
-   "customer": "Christmas 2026 order",
-   "location": "FRONT — Logo #1, 2c — 27: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + ~10 CUST-SUPPLIED long sleeves",
-   "locationLabel": "Logo 1 Front",
-   "day": "2026-12-03",
-   "expected": 27,
-   "scheduleSignature": "[\"6733\",\"FRONT — Logo #1, 2c — 27: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + ~10 CUST-SUPPLIED long sleeves\",27]",
-   "note": "NO MOCKUP IN PRINTAVO. Logo #1 = hoodies + supplied long sleeves; Logo #2 = DM132 long sleeves.",
-   "artworkLabel": "Reference from the weekly press board",
-   "groups": [
-    {
-     "id": "54171149:112744446",
-     "style": "5171",
-     "color": "Pigeon Blue",
-     "lineItemIds": [
-      "112744446"
-     ],
-     "sizes": [
-      {
-       "id": "54171149:112744446:S",
-       "label": "S",
-       "expected": 1,
-       "sources": [
-        {
-         "lineItemId": "112744446",
-         "size": "size_s",
-         "expected": 1
-        }
-       ]
-      },
-      {
-       "id": "54171149:112744446:XL",
-       "label": "XL",
-       "expected": 1,
-       "sources": [
-        {
-         "lineItemId": "112744446",
-         "size": "size_xl",
-         "expected": 1
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "54171149:112744447",
-     "style": "5161",
-     "color": "Cypress",
-     "lineItemIds": [
-      "112744447"
-     ],
-     "sizes": [
-      {
-       "id": "54171149:112744447:S",
-       "label": "S",
-       "expected": 1,
-       "sources": [
-        {
-         "lineItemId": "112744447",
-         "size": "size_s",
-         "expected": 1
-        }
-       ]
-      },
-      {
-       "id": "54171149:112744447:L",
-       "label": "L",
-       "expected": 4,
-       "sources": [
-        {
-         "lineItemId": "112744447",
-         "size": "size_l",
-         "expected": 4
-        }
-       ]
-      },
-      {
-       "id": "54171149:112744447:XL",
-       "label": "XL",
-       "expected": 3,
-       "sources": [
-        {
-         "lineItemId": "112744447",
-         "size": "size_xl",
-         "expected": 3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "54171149:112744448",
-     "style": "5161",
-     "color": "Black",
-     "lineItemIds": [
-      "112744448"
-     ],
-     "sizes": [
-      {
-       "id": "54171149:112744448:L",
-       "label": "L",
-       "expected": 4,
-       "sources": [
-        {
-         "lineItemId": "112744448",
-         "size": "size_l",
-         "expected": 4
-        }
-       ]
-      },
-      {
-       "id": "54171149:112744448:XL",
-       "label": "XL",
-       "expected": 3,
-       "sources": [
-        {
-         "lineItemId": "112744448",
-         "size": "size_xl",
-         "expected": 3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "54171149:112744449",
-     "style": "CUST-SUPPLIED",
-     "color": "Long sleeves (est.)",
-     "lineItemIds": [
-      "112744449"
-     ],
-     "sizes": [
-      {
-       "id": "54171149:112744449:ALL",
-       "label": "ALL",
-       "expected": 10,
-       "sources": [
-        {
-         "lineItemId": "112744449",
-         "size": "size_other",
-         "expected": 10
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "6733-logo1-back",
-   "job": "6733",
-   "runId": "25321617:6733-logo1-back",
-   "batchKeys": [
-    "25321617:54171149"
-   ],
-   "customer": "Christmas 2026 order",
-   "location": "BACK — Logo #1, 2c — same 27",
-   "locationLabel": "Logo 1 Back",
-   "day": "2026-12-03",
-   "expected": 27,
-   "scheduleSignature": "[\"6733\",\"BACK — Logo #1, 2c — same 27\",27]",
-   "note": "",
-   "artworkLabel": "Reference from the weekly press board",
-   "groups": [
-    {
-     "id": "54171149:112744446",
-     "style": "5171",
-     "color": "Pigeon Blue",
-     "lineItemIds": [
-      "112744446"
-     ],
-     "sizes": [
-      {
-       "id": "54171149:112744446:S",
-       "label": "S",
-       "expected": 1,
-       "sources": [
-        {
-         "lineItemId": "112744446",
-         "size": "size_s",
-         "expected": 1
-        }
-       ]
-      },
-      {
-       "id": "54171149:112744446:XL",
-       "label": "XL",
-       "expected": 1,
-       "sources": [
-        {
-         "lineItemId": "112744446",
-         "size": "size_xl",
-         "expected": 1
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "54171149:112744447",
-     "style": "5161",
-     "color": "Cypress",
-     "lineItemIds": [
-      "112744447"
-     ],
-     "sizes": [
-      {
-       "id": "54171149:112744447:S",
-       "label": "S",
-       "expected": 1,
-       "sources": [
-        {
-         "lineItemId": "112744447",
-         "size": "size_s",
-         "expected": 1
-        }
-       ]
-      },
-      {
-       "id": "54171149:112744447:L",
-       "label": "L",
-       "expected": 4,
-       "sources": [
-        {
-         "lineItemId": "112744447",
-         "size": "size_l",
-         "expected": 4
-        }
-       ]
-      },
-      {
-       "id": "54171149:112744447:XL",
-       "label": "XL",
-       "expected": 3,
-       "sources": [
-        {
-         "lineItemId": "112744447",
-         "size": "size_xl",
-         "expected": 3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "54171149:112744448",
-     "style": "5161",
-     "color": "Black",
-     "lineItemIds": [
-      "112744448"
-     ],
-     "sizes": [
-      {
-       "id": "54171149:112744448:L",
-       "label": "L",
-       "expected": 4,
-       "sources": [
-        {
-         "lineItemId": "112744448",
-         "size": "size_l",
-         "expected": 4
-        }
-       ]
-      },
-      {
-       "id": "54171149:112744448:XL",
-       "label": "XL",
-       "expected": 3,
-       "sources": [
-        {
-         "lineItemId": "112744448",
-         "size": "size_xl",
-         "expected": 3
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "54171149:112744449",
-     "style": "CUST-SUPPLIED",
-     "color": "Long sleeves (est.)",
-     "lineItemIds": [
-      "112744449"
-     ],
-     "sizes": [
-      {
-       "id": "54171149:112744449:ALL",
-       "label": "ALL",
-       "expected": 10,
-       "sources": [
-        {
-         "lineItemId": "112744449",
-         "size": "size_other",
-         "expected": 10
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "6733-logo2-front",
-   "job": "6733",
-   "runId": "25321617:6733-logo2-front",
-   "batchKeys": [
+    "25321617:54171149",
     "25321617:54171150"
    ],
-   "customer": "Christmas 2026 order",
-   "location": "FRONT — Logo #2, 2c — 38 DM132 long sleeves: 19 Black Frost + 19 Red Frost",
-   "locationLabel": "Logo 2 Front",
+   "customer": "Sky Electric — Christmas 2026",
+   "location": "FRONT ONLY — SKY Electric badge, 4c — 55: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + 38 DM132 long sleeves (19 Black Frost + 19 Red Frost)",
+   "locationLabel": "Front",
    "day": "2026-12-03",
-   "expected": 38,
-   "scheduleSignature": "[\"6733\",\"FRONT — Logo #2, 2c — 38 DM132 long sleeves: 19 Black Frost + 19 Red Frost\",38]",
-   "note": "",
+   "expected": 55,
+   "scheduleSignature": "[\"6733\",\"FRONT ONLY — SKY Electric badge, 4c — 55: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + 38 DM132 long sleeves (19 Black Frost + 19 Red Frost)\",55]",
+   "note": "GREEN badge on Pigeon Blue + Black hoodies and Black Frost long sleeves; GREY badge on Cypress hoodies and Red Frost long sleeves. Front only — no back. Updated Thu 12/3.",
+   "image": "/data/mocks/2026-11-30/6733_front.jpg",
    "artworkLabel": "Reference from the weekly press board",
    "groups": [
+    {
+     "id": "54171149:112744446",
+     "style": "5171",
+     "color": "Pigeon Blue",
+     "lineItemIds": [
+      "112744446"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744446:S",
+       "label": "S",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744446",
+         "size": "size_s",
+         "expected": 1
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744446:XL",
+       "label": "XL",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744446",
+         "size": "size_xl",
+         "expected": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171149:112744447",
+     "style": "5161",
+     "color": "Cypress",
+     "lineItemIds": [
+      "112744447"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744447:S",
+       "label": "S",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_s",
+         "expected": 1
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744447:L",
+       "label": "L",
+       "expected": 4,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_l",
+         "expected": 4
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744447:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171149:112744448",
+     "style": "5161",
+     "color": "Black",
+     "lineItemIds": [
+      "112744448"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744448:L",
+       "label": "L",
+       "expected": 4,
+       "sources": [
+        {
+         "lineItemId": "112744448",
+         "size": "size_l",
+         "expected": 4
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744448:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744448",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
     {
      "id": "54171150:112744450",
      "style": "DM132",
@@ -10530,176 +10338,80 @@
    ]
   },
   {
-   "id": "6733-logo2-back",
+   "id": "6733-golf-lc",
    "job": "6733",
-   "runId": "25321617:6733-logo2-back",
+   "runId": "25321617:6733-golf-lc",
    "batchKeys": [
-    "25321617:54171150"
+    "25321617:54171149"
    ],
-   "customer": "Christmas 2026 order",
-   "location": "BACK — Logo #2, 2c — same 38",
-   "locationLabel": "Logo 2 Back",
+   "customer": "Sky Electric — Christmas 2026",
+   "location": "LEFT CHEST — hex bolt icon, 2c — ~10 CUST-SUPPLIED golf long sleeves / 1/4-zips",
+   "locationLabel": "Left Chest",
    "day": "2026-12-03",
-   "expected": 38,
-   "scheduleSignature": "[\"6733\",\"BACK — Logo #2, 2c — same 38\",38]",
-   "note": "",
+   "expected": 10,
+   "scheduleSignature": "[\"6733\",\"LEFT CHEST — hex bolt icon, 2c — ~10 CUST-SUPPLIED golf long sleeves / 1/4-zips\",10]",
+   "note": "GREEN badge on Pigeon Blue + Black hoodies and Black Frost long sleeves; GREY badge on Cypress hoodies and Red Frost long sleeves. Front only — no back. Updated Thu 12/3.",
+   "image": "/data/mocks/2026-11-30/6733_golf_lc.jpg",
    "artworkLabel": "Reference from the weekly press board",
    "groups": [
     {
-     "id": "54171150:112744450",
-     "style": "DM132",
-     "color": "Black Frost",
+     "id": "54171149:112744449",
+     "style": "CUST-SUPPLIED",
+     "color": "Golf / supplied long sleeves (est.)",
      "lineItemIds": [
-      "112744450"
+      "112744449"
      ],
      "sizes": [
       {
-       "id": "54171150:112744450:S",
-       "label": "S",
-       "expected": 3,
+       "id": "54171149:112744449:ALL",
+       "label": "ALL",
+       "expected": 10,
        "sources": [
         {
-         "lineItemId": "112744450",
-         "size": "size_s",
-         "expected": 3
-        }
-       ]
-      },
-      {
-       "id": "54171150:112744450:M",
-       "label": "M",
-       "expected": 3,
-       "sources": [
-        {
-         "lineItemId": "112744450",
-         "size": "size_m",
-         "expected": 3
-        }
-       ]
-      },
-      {
-       "id": "54171150:112744450:L",
-       "label": "L",
-       "expected": 6,
-       "sources": [
-        {
-         "lineItemId": "112744450",
-         "size": "size_l",
-         "expected": 6
-        }
-       ]
-      },
-      {
-       "id": "54171150:112744450:XL",
-       "label": "XL",
-       "expected": 5,
-       "sources": [
-        {
-         "lineItemId": "112744450",
-         "size": "size_xl",
-         "expected": 5
+         "lineItemId": "112744449",
+         "size": "size_other",
+         "expected": 10
         }
        ]
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "6733-golf-hip",
+   "job": "6733",
+   "runId": "25321617:6733-golf-hip",
+   "batchKeys": [
+    "25321617:54171149"
+   ],
+   "customer": "Sky Electric — Christmas 2026",
+   "location": "BACK RIGHT HIP — hex bolt icon, 2c — same ~10 CUST-SUPPLIED",
+   "locationLabel": "Back Right Hip",
+   "day": "2026-12-03",
+   "expected": 10,
+   "scheduleSignature": "[\"6733\",\"BACK RIGHT HIP — hex bolt icon, 2c — same ~10 CUST-SUPPLIED\",10]",
+   "note": "GREEN badge on Pigeon Blue + Black hoodies and Black Frost long sleeves; GREY badge on Cypress hoodies and Red Frost long sleeves. Front only — no back. Updated Thu 12/3.",
+   "image": "/data/mocks/2026-11-30/6733_golf_black.jpg",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
     {
-     "id": "54171150:112744451",
-     "style": "DM132",
-     "color": "Black Frost",
+     "id": "54171149:112744449",
+     "style": "CUST-SUPPLIED",
+     "color": "Golf / supplied long sleeves (est.)",
      "lineItemIds": [
-      "112744451"
+      "112744449"
      ],
      "sizes": [
       {
-       "id": "54171150:112744451:2XL",
-       "label": "2XL",
-       "expected": 2,
+       "id": "54171149:112744449:ALL",
+       "label": "ALL",
+       "expected": 10,
        "sources": [
         {
-         "lineItemId": "112744451",
-         "size": "size_2xl",
-         "expected": 2
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "54171150:112744452",
-     "style": "DM132",
-     "color": "Red Frost",
-     "lineItemIds": [
-      "112744452"
-     ],
-     "sizes": [
-      {
-       "id": "54171150:112744452:S",
-       "label": "S",
-       "expected": 3,
-       "sources": [
-        {
-         "lineItemId": "112744452",
-         "size": "size_s",
-         "expected": 3
-        }
-       ]
-      },
-      {
-       "id": "54171150:112744452:M",
-       "label": "M",
-       "expected": 3,
-       "sources": [
-        {
-         "lineItemId": "112744452",
-         "size": "size_m",
-         "expected": 3
-        }
-       ]
-      },
-      {
-       "id": "54171150:112744452:L",
-       "label": "L",
-       "expected": 6,
-       "sources": [
-        {
-         "lineItemId": "112744452",
-         "size": "size_l",
-         "expected": 6
-        }
-       ]
-      },
-      {
-       "id": "54171150:112744452:XL",
-       "label": "XL",
-       "expected": 5,
-       "sources": [
-        {
-         "lineItemId": "112744452",
-         "size": "size_xl",
-         "expected": 5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "54171150:112744453",
-     "style": "DM132",
-     "color": "Red Frost",
-     "lineItemIds": [
-      "112744453"
-     ],
-     "sizes": [
-      {
-       "id": "54171150:112744453:2XL",
-       "label": "2XL",
-       "expected": 2,
-       "sources": [
-        {
-         "lineItemId": "112744453",
-         "size": "size_2xl",
-         "expected": 2
+         "lineItemId": "112744449",
+         "size": "size_other",
+         "expected": 10
         }
        ]
       }
@@ -14249,6 +13961,670 @@
          "lineItemId": "111242346",
          "size": "size_2xl",
          "expected": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6733-logo1-front",
+   "job": "6733",
+   "runId": "25321617:6733-logo1-front",
+   "batchKeys": [
+    "25321617:54171149"
+   ],
+   "customer": "Christmas 2026 order",
+   "location": "FRONT — Logo #1, 2c — 27: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + ~10 CUST-SUPPLIED long sleeves",
+   "locationLabel": "Logo 1 Front",
+   "day": "2026-12-03",
+   "expected": 27,
+   "scheduleSignature": "[\"6733\",\"FRONT — Logo #1, 2c — 27: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + ~10 CUST-SUPPLIED long sleeves\",27]",
+   "note": "NO MOCKUP IN PRINTAVO. Logo #1 = hoodies + supplied long sleeves; Logo #2 = DM132 long sleeves.",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
+    {
+     "id": "54171149:112744446",
+     "style": "5171",
+     "color": "Pigeon Blue",
+     "lineItemIds": [
+      "112744446"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744446:S",
+       "label": "S",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744446",
+         "size": "size_s",
+         "expected": 1
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744446:XL",
+       "label": "XL",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744446",
+         "size": "size_xl",
+         "expected": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171149:112744447",
+     "style": "5161",
+     "color": "Cypress",
+     "lineItemIds": [
+      "112744447"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744447:S",
+       "label": "S",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_s",
+         "expected": 1
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744447:L",
+       "label": "L",
+       "expected": 4,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_l",
+         "expected": 4
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744447:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171149:112744448",
+     "style": "5161",
+     "color": "Black",
+     "lineItemIds": [
+      "112744448"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744448:L",
+       "label": "L",
+       "expected": 4,
+       "sources": [
+        {
+         "lineItemId": "112744448",
+         "size": "size_l",
+         "expected": 4
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744448:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744448",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171149:112744449",
+     "style": "CUST-SUPPLIED",
+     "color": "Long sleeves (est.)",
+     "lineItemIds": [
+      "112744449"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744449:ALL",
+       "label": "ALL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112744449",
+         "size": "size_other",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6733-logo1-back",
+   "job": "6733",
+   "runId": "25321617:6733-logo1-back",
+   "batchKeys": [
+    "25321617:54171149"
+   ],
+   "customer": "Christmas 2026 order",
+   "location": "BACK — Logo #1, 2c — same 27",
+   "locationLabel": "Logo 1 Back",
+   "day": "2026-12-03",
+   "expected": 27,
+   "scheduleSignature": "[\"6733\",\"BACK — Logo #1, 2c — same 27\",27]",
+   "note": "",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
+    {
+     "id": "54171149:112744446",
+     "style": "5171",
+     "color": "Pigeon Blue",
+     "lineItemIds": [
+      "112744446"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744446:S",
+       "label": "S",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744446",
+         "size": "size_s",
+         "expected": 1
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744446:XL",
+       "label": "XL",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744446",
+         "size": "size_xl",
+         "expected": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171149:112744447",
+     "style": "5161",
+     "color": "Cypress",
+     "lineItemIds": [
+      "112744447"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744447:S",
+       "label": "S",
+       "expected": 1,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_s",
+         "expected": 1
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744447:L",
+       "label": "L",
+       "expected": 4,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_l",
+         "expected": 4
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744447:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744447",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171149:112744448",
+     "style": "5161",
+     "color": "Black",
+     "lineItemIds": [
+      "112744448"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744448:L",
+       "label": "L",
+       "expected": 4,
+       "sources": [
+        {
+         "lineItemId": "112744448",
+         "size": "size_l",
+         "expected": 4
+        }
+       ]
+      },
+      {
+       "id": "54171149:112744448:XL",
+       "label": "XL",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744448",
+         "size": "size_xl",
+         "expected": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171149:112744449",
+     "style": "CUST-SUPPLIED",
+     "color": "Long sleeves (est.)",
+     "lineItemIds": [
+      "112744449"
+     ],
+     "sizes": [
+      {
+       "id": "54171149:112744449:ALL",
+       "label": "ALL",
+       "expected": 10,
+       "sources": [
+        {
+         "lineItemId": "112744449",
+         "size": "size_other",
+         "expected": 10
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6733-logo2-front",
+   "job": "6733",
+   "runId": "25321617:6733-logo2-front",
+   "batchKeys": [
+    "25321617:54171150"
+   ],
+   "customer": "Christmas 2026 order",
+   "location": "FRONT — Logo #2, 2c — 38 DM132 long sleeves: 19 Black Frost + 19 Red Frost",
+   "locationLabel": "Logo 2 Front",
+   "day": "2026-12-03",
+   "expected": 38,
+   "scheduleSignature": "[\"6733\",\"FRONT — Logo #2, 2c — 38 DM132 long sleeves: 19 Black Frost + 19 Red Frost\",38]",
+   "note": "",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
+    {
+     "id": "54171150:112744450",
+     "style": "DM132",
+     "color": "Black Frost",
+     "lineItemIds": [
+      "112744450"
+     ],
+     "sizes": [
+      {
+       "id": "54171150:112744450:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744450",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744450:M",
+       "label": "M",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744450",
+         "size": "size_m",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744450:L",
+       "label": "L",
+       "expected": 6,
+       "sources": [
+        {
+         "lineItemId": "112744450",
+         "size": "size_l",
+         "expected": 6
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744450:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112744450",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171150:112744451",
+     "style": "DM132",
+     "color": "Black Frost",
+     "lineItemIds": [
+      "112744451"
+     ],
+     "sizes": [
+      {
+       "id": "54171150:112744451:2XL",
+       "label": "2XL",
+       "expected": 2,
+       "sources": [
+        {
+         "lineItemId": "112744451",
+         "size": "size_2xl",
+         "expected": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171150:112744452",
+     "style": "DM132",
+     "color": "Red Frost",
+     "lineItemIds": [
+      "112744452"
+     ],
+     "sizes": [
+      {
+       "id": "54171150:112744452:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744452",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744452:M",
+       "label": "M",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744452",
+         "size": "size_m",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744452:L",
+       "label": "L",
+       "expected": 6,
+       "sources": [
+        {
+         "lineItemId": "112744452",
+         "size": "size_l",
+         "expected": 6
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744452:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112744452",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171150:112744453",
+     "style": "DM132",
+     "color": "Red Frost",
+     "lineItemIds": [
+      "112744453"
+     ],
+     "sizes": [
+      {
+       "id": "54171150:112744453:2XL",
+       "label": "2XL",
+       "expected": 2,
+       "sources": [
+        {
+         "lineItemId": "112744453",
+         "size": "size_2xl",
+         "expected": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6733-logo2-back",
+   "job": "6733",
+   "runId": "25321617:6733-logo2-back",
+   "batchKeys": [
+    "25321617:54171150"
+   ],
+   "customer": "Christmas 2026 order",
+   "location": "BACK — Logo #2, 2c — same 38",
+   "locationLabel": "Logo 2 Back",
+   "day": "2026-12-03",
+   "expected": 38,
+   "scheduleSignature": "[\"6733\",\"BACK — Logo #2, 2c — same 38\",38]",
+   "note": "",
+   "artworkLabel": "Reference from the weekly press board",
+   "groups": [
+    {
+     "id": "54171150:112744450",
+     "style": "DM132",
+     "color": "Black Frost",
+     "lineItemIds": [
+      "112744450"
+     ],
+     "sizes": [
+      {
+       "id": "54171150:112744450:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744450",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744450:M",
+       "label": "M",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744450",
+         "size": "size_m",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744450:L",
+       "label": "L",
+       "expected": 6,
+       "sources": [
+        {
+         "lineItemId": "112744450",
+         "size": "size_l",
+         "expected": 6
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744450:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112744450",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171150:112744451",
+     "style": "DM132",
+     "color": "Black Frost",
+     "lineItemIds": [
+      "112744451"
+     ],
+     "sizes": [
+      {
+       "id": "54171150:112744451:2XL",
+       "label": "2XL",
+       "expected": 2,
+       "sources": [
+        {
+         "lineItemId": "112744451",
+         "size": "size_2xl",
+         "expected": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171150:112744452",
+     "style": "DM132",
+     "color": "Red Frost",
+     "lineItemIds": [
+      "112744452"
+     ],
+     "sizes": [
+      {
+       "id": "54171150:112744452:S",
+       "label": "S",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744452",
+         "size": "size_s",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744452:M",
+       "label": "M",
+       "expected": 3,
+       "sources": [
+        {
+         "lineItemId": "112744452",
+         "size": "size_m",
+         "expected": 3
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744452:L",
+       "label": "L",
+       "expected": 6,
+       "sources": [
+        {
+         "lineItemId": "112744452",
+         "size": "size_l",
+         "expected": 6
+        }
+       ]
+      },
+      {
+       "id": "54171150:112744452:XL",
+       "label": "XL",
+       "expected": 5,
+       "sources": [
+        {
+         "lineItemId": "112744452",
+         "size": "size_xl",
+         "expected": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "54171150:112744453",
+     "style": "DM132",
+     "color": "Red Frost",
+     "lineItemIds": [
+      "112744453"
+     ],
+     "sizes": [
+      {
+       "id": "54171150:112744453:2XL",
+       "label": "2XL",
+       "expected": 2,
+       "sources": [
+        {
+         "lineItemId": "112744453",
+         "size": "size_2xl",
+         "expected": 2
         }
        ]
       }

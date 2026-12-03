@@ -1281,73 +1281,96 @@
      "noest": true
     },
     {
-     "id": "6733-logo1-front",
+     "id": "6733-front",
      "job": "6733",
      "url": "https://www.printavo.com/invoices/25321617",
-     "customer": "Christmas 2026 order",
-     "nickname": "Christmas 2026",
-     "location": "FRONT — Logo #1, 2c — 27: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + ~10 CUST-SUPPLIED long sleeves",
-     "qty": 27,
-     "colors": 2,
-     "screens": 2,
+     "customer": "Sky Electric — Christmas 2026",
+     "nickname": "Sky Electric",
+     "location": "FRONT ONLY — SKY Electric badge, 4c — 55: 17 AS Colour hoodies (8 Cypress + 7 Black + 2 Pigeon Blue) + 38 DM132 long sleeves (19 Black Frost + 19 Red Frost)",
+     "qty": 55,
+     "colors": 4,
+     "screens": 4,
+     "img": "6733_front",
      "due": "2026-12-03",
-     "inks": [],
+     "inks": [
+      {
+       "n": "Black",
+       "hex": "#111111"
+      },
+      {
+       "n": "White",
+       "hex": "#FFFFFF"
+      },
+      {
+       "n": "Green — Pigeon Blue + Black hoodies, Black Frost LS (28)",
+       "hex": "#5DBB2F"
+      },
+      {
+       "n": "Grey — Cypress hoodies, Red Frost LS (27)",
+       "hex": "#97999B"
+      }
+     ],
      "tags": [
-      "VERIFY",
-      "CUST-SUPPLIED"
+      "INK SWAP"
      ],
      "noest": true,
-     "alert": "ART NOT IN — 2c front / 2c back is a placeholder. Customer-supplied long sleeve count (10) is an estimate.",
-     "note": "NO MOCKUP IN PRINTAVO. Logo #1 = hoodies + supplied long sleeves; Logo #2 = DM132 long sleeves. Blanks ETA Wed 12/2 (DM132 long sleeves + AS Colour hoods)."
+     "alert": "AS Colour hoodies still show ORDERED (ordering direct) and DM132 long sleeves are only PARTIALLY received — check blanks before setup.",
+     "note": "GREEN badge on Pigeon Blue + Black hoodies and Black Frost long sleeves; GREY badge on Cypress hoodies and Red Frost long sleeves. Front only — no back. Updated Thu 12/3."
     },
     {
-     "id": "6733-logo1-back",
+     "id": "6733-golf-lc",
      "job": "6733",
      "url": "https://www.printavo.com/invoices/25321617",
-     "customer": "Christmas 2026 order",
-     "nickname": "Christmas 2026",
-     "location": "BACK — Logo #1, 2c — same 27",
-     "qty": 27,
+     "customer": "Sky Electric — Christmas 2026",
+     "nickname": "Sky Electric",
+     "location": "LEFT CHEST — hex bolt icon, 2c — ~10 CUST-SUPPLIED golf long sleeves / 1/4-zips",
+     "qty": 10,
      "colors": 2,
      "screens": 2,
+     "img": "6733_golf_lc",
      "due": "2026-12-03",
-     "inks": [],
-     "tags": [
-      "VERIFY",
-      "CUST-SUPPLIED"
+     "inks": [
+      {
+       "n": "White — grey hoodie + black 1/4-zip",
+       "hex": "#FFFFFF"
+      },
+      {
+       "n": "Peach / orange — slate 1/4-zip (match the zipper)",
+       "hex": "#E0916B"
+      }
      ],
-     "noest": true
-    },
-    {
-     "id": "6733-logo2-front",
-     "job": "6733",
-     "url": "https://www.printavo.com/invoices/25321617",
-     "customer": "Christmas 2026 order",
-     "nickname": "Christmas 2026",
-     "location": "FRONT — Logo #2, 2c — 38 DM132 long sleeves: 19 Black Frost + 19 Red Frost",
-     "qty": 38,
-     "colors": 2,
-     "screens": 2,
-     "due": "2026-12-03",
-     "inks": [],
      "tags": [
+      "CUST-SUPPLIED",
+      "INK SWAP",
       "VERIFY"
      ],
      "noest": true
     },
     {
-     "id": "6733-logo2-back",
+     "id": "6733-golf-hip",
      "job": "6733",
      "url": "https://www.printavo.com/invoices/25321617",
-     "customer": "Christmas 2026 order",
-     "nickname": "Christmas 2026",
-     "location": "BACK — Logo #2, 2c — same 38",
-     "qty": 38,
+     "customer": "Sky Electric — Christmas 2026",
+     "nickname": "Sky Electric",
+     "location": "BACK RIGHT HIP — hex bolt icon, 2c — same ~10 CUST-SUPPLIED",
+     "qty": 10,
      "colors": 2,
      "screens": 2,
+     "img": "6733_golf_black",
      "due": "2026-12-03",
-     "inks": [],
+     "inks": [
+      {
+       "n": "White — grey hoodie + black 1/4-zip",
+       "hex": "#FFFFFF"
+      },
+      {
+       "n": "Peach / orange — slate 1/4-zip (match the zipper)",
+       "hex": "#E0916B"
+      }
+     ],
      "tags": [
+      "CUST-SUPPLIED",
+      "INK SWAP",
       "VERIFY"
      ],
      "noest": true
@@ -1356,23 +1379,23 @@
    "flags": [
     [
      "CREW",
-     "Jalen + Spencer + Corey. ~14.1 press-hrs carded."
+     "Jalen + Spencer + Corey. ~13.8 press-hrs carded."
     ],
     [
      "RUN ORDER",
-     "6665 Hope Chest (moved from Wed, 2 runs) → 6661 I-15 (LC, back) → 6661 PCH (LC, back) → 6701 → 6720 XD Roofing → 6733 Christmas (4 runs)."
+     "6665 Hope Chest (moved from Wed, 2 runs) → 6661 I-15 (LC, back) → 6661 PCH (LC, back) → 6701 → 6720 XD Roofing → 6733 Sky Electric (front 4c, then golf left chest + back right hip)."
     ],
     [
      "BLANKS LATE",
-     "6665 — 10 Steel Blue XL land Thu 12/3 (rest Wed 12/2). 6661 — 8 Classic Red XL land Thu 12/3 (rest Wed 12/2); 13 Burnside polos + 8 ST581 not ordered (out of stock). 6701 — 4 Dust M crews sold out, not ordered. 6720 — Darkwood Tree Camo XL out of stock, not ordered."
+     "6665 — 10 Steel Blue XL land Thu 12/3 (rest Wed 12/2). 6661 — 8 Classic Red XL land Thu 12/3 (rest Wed 12/2); 13 Burnside polos + 8 ST581 not ordered (out of stock). 6701 — 4 Dust M crews sold out, not ordered. 6720 — Darkwood Tree Camo XL out of stock, not ordered. 6733 — AS Colour hoodies still show ordered; DM132 long sleeves partially received."
     ],
     [
      "VERIFY",
-     "6665 — no placements on the order, ink for Pitch Black. 6661 — garment colors don't match the mockup; 8 ST581 1/4-zips carded LEFT CHEST ONLY (order doesn't say); womens + polos are LC only. 6733 — art not in, color counts are placeholders, supplied counts are estimates."
+     "6665 — no placements on the order, ink for Pitch Black. 6661 — garment colors don't match the mockup; 8 ST581 1/4-zips carded LEFT CHEST ONLY (order doesn't say); womens + polos are LC only. 6733 — customer-supplied golf count (~10) is an estimate; ink per garment on the golf pieces."
     ],
     [
      "COUNT IN",
-     "6733 — customer-supplied long sleeves (~10)."
+     "6733 — customer-supplied golf long sleeves / 1/4-zips (~10)."
     ],
     [
      "NOT PRESS",
@@ -1505,6 +1528,9 @@
   "6720_xd": "/data/mocks/2026-11-30/6720_xd.jpg",
   "6724_frontback": "/data/mocks/2026-11-30/6724_frontback.jpg",
   "6724_sleeves_green": "/data/mocks/2026-11-30/6724_sleeves_green.jpg",
-  "6724_sleeves_pink": "/data/mocks/2026-11-30/6724_sleeves_pink.jpg"
+  "6724_sleeves_pink": "/data/mocks/2026-11-30/6724_sleeves_pink.jpg",
+  "6733_front": "/data/mocks/2026-11-30/6733_front.jpg",
+  "6733_golf_lc": "/data/mocks/2026-11-30/6733_golf_lc.jpg",
+  "6733_golf_black": "/data/mocks/2026-11-30/6733_golf_black.jpg"
  }
 }
