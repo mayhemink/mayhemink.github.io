@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "note": "dealer costs = SanMar myPrice; base covers through XL; weekly task refreshes the 15 stalest styles",
   "styles": {
     "1717": {
@@ -840,7 +840,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-09",
+      "checked": "2026-12-07",
       "costs": {
         "color": {
           "base": 3.79,
@@ -971,7 +971,7 @@
         "YXL"
       ],
       "verified": true,
-      "checked": "2026-10-09",
+      "checked": "2026-12-07",
       "costs": {
         "color": {
           "base": 2.99
@@ -987,7 +987,7 @@
         "YXL"
       ],
       "verified": true,
-      "checked": "2026-10-09",
+      "checked": "2026-12-07",
       "costs": {
         "color": {
           "base": 2.79
@@ -1003,7 +1003,7 @@
         "YXL"
       ],
       "verified": true,
-      "checked": "2026-10-09",
+      "checked": "2026-12-07",
       "costs": {
         "white": {
           "base": 2.31
@@ -1022,7 +1022,7 @@
         "YXL"
       ],
       "verified": true,
-      "checked": "2026-10-09",
+      "checked": "2026-12-07",
       "costs": {
         "color": {
           "base": 10.66
@@ -1347,7 +1347,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-07",
       "costs": {
         "color": {
           "base": 3.09,
@@ -1366,7 +1366,7 @@
         "XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-07",
       "costs": {
         "color": {
           "base": 2.95
@@ -1384,7 +1384,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-07",
       "costs": {
         "white": {
           "base": 13.55,
@@ -1412,21 +1412,21 @@
         "5XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-07",
       "costs": {
         "white": {
-          "base": 2.47,
-          "2XL": 4.27,
-          "3XL": 5.33,
-          "4XL": 5.33,
-          "5XL": 5.33
+          "base": 2.35,
+          "2XL": 4.42,
+          "3XL": 5.95,
+          "4XL": 5.95,
+          "5XL": 5.95
         },
         "color": {
-          "base": 2.78,
-          "2XL": 5.02,
-          "3XL": 6.69,
-          "4XL": 6.69,
-          "5XL": 6.69
+          "base": 2.35,
+          "2XL": 4.89,
+          "3XL": 6.79,
+          "4XL": 6.79,
+          "5XL": 6.79
         }
       }
     },
@@ -1444,23 +1444,23 @@
         "6XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-07",
       "costs": {
         "white": {
-          "base": 2.89,
-          "2XL": 4.7,
-          "3XL": 6.8,
-          "4XL": 7.8,
-          "5XL": 7.8,
-          "6XL": 7.8
+          "base": 2.7,
+          "2XL": 4.45,
+          "3XL": 5.5,
+          "4XL": 6.2,
+          "5XL": 6.2,
+          "6XL": 6.2
         },
         "color": {
-          "base": 2.99,
-          "2XL": 5.9,
-          "3XL": 6.8,
-          "4XL": 7.8,
-          "5XL": 7.8,
-          "6XL": 7.8
+          "base": 2.8,
+          "2XL": 4.8,
+          "3XL": 5.6,
+          "4XL": 6.31,
+          "5XL": 6.31,
+          "6XL": 6.31
         }
       }
     },
@@ -1476,7 +1476,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-07",
       "costs": {
         "color": {
           "base": 25.22,
@@ -1497,19 +1497,19 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-07",
       "costs": {
         "white": {
           "base": 3.8,
-          "2XL": 4.77,
-          "3XL": 6.65,
-          "4XL": 6.65
+          "2XL": 6.21,
+          "3XL": 8.19,
+          "4XL": 8.19
         },
         "color": {
           "base": 5.04,
-          "2XL": 6.32,
-          "3XL": 7.91,
-          "4XL": 7.91
+          "2XL": 7.92,
+          "3XL": 9.97,
+          "4XL": 9.97
         }
       }
     },
@@ -1525,7 +1525,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-07",
       "costs": {
         "color": {
           "base": 9.81,
@@ -1648,7 +1648,13 @@
         "L",
         "XL"
       ],
-      "verified": false
+      "verified": true,
+      "checked": "2026-12-07",
+      "costs": {
+        "color": {
+          "base": 7.75
+        }
+      }
     },
     "235": {
       "sizes": [
@@ -1945,7 +1951,15 @@
         "2XL",
         "3XL"
       ],
-      "verified": false
+      "verified": true,
+      "checked": "2026-12-07",
+      "costs": {
+        "color": {
+          "base": 6.81,
+          "2XL": 11.35,
+          "3XL": 13.62
+        }
+      }
     },
     "PRM3500": {
       "sizes": [
