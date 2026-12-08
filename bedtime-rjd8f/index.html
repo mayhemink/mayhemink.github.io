@@ -428,15 +428,15 @@ details[open] summary::after{content:"–"}
     const lw = naps.length ? toMin(naps[naps.length-1].end) : wake;
     if(lw!=null && !(d.open&&d.open.start)){
       const n = naps.length;
-      const w = n===0 ? 120 : n===1 ? 120 : 135;
+      const w = n===0 ? 140 : n===1 ? 155 : 135;
       const cand = lw + w;
-      if(n<=2 && cand <= 16*60+15 && r.total < 195){ r.nextNap = cand; r.napLabel = n===0?"Nap 1":n===1?"Nap 2":"Nap 3"; }
-      else if(n>=3 && cand <= 16*60+15 && r.total < 165){ r.nextNap = cand; r.napLabel = "Catnap"; }
+      if(n<=1 && cand <= 15*60+30){ r.nextNap = cand; r.napLabel = n===0?"Nap 1":"Nap 2"; }
+      else if(n===2 && lw <= 14*60+15 && cand <= 15*60+45 && r.total < 165){ r.nextNap = cand; r.napLabel = "Catnap (20–30 min, done by 4:15)"; }
     }
     if(!naps.length){
       if(wake==null) return r;
       r.lastWake = wake;
-      r.notes.push("No naps logged yet. First nap about 2 hours after waking, around "+pretty(wake+120)+".");
+      r.notes.push("No naps logged yet. First nap about 2:20 after waking, around "+pretty(wake+140)+".");
       return r;
     }
     const last = naps[naps.length-1];
@@ -445,14 +445,16 @@ details[open] summary::after{content:"–"}
     const total = r.total;
 
     let win, why;
-    if(lastDur<=35 && lastWake>=16*60+30){
+    if(lastDur<=35 && lastWake>=16*60){
       win = 70; why = "After a late catnap he only needs about an hour before the crib.";
+    } else if(naps.length<=2 && total>=150){
+      win = 180; why = "Two good naps today, so use the full 3-hour last window.";
+    } else if(naps.length<=2){
+      win = 165; why = "Two-nap day with under 2½ hours of sleep, so a 2:45 last window.";
     } else if(total>=180){
-      win = 150; why = "He’s banked 3 hours of naps, so use the full 2½-hour window.";
-    } else if(total<150){
-      win = 135; why = "Under 2½ hours of naps, so take the short end of the window (2:15).";
+      win = 160; why = "Three naps and 3 hours banked, so about a 2:40 window.";
     } else {
-      win = 140; why = "A normal nap day: about a 2:20 window.";
+      win = 150; why = "Three-nap day: about a 2:30 window.";
     }
     let crib = lastWake + win;
     const floor = total<120 ? 17*60+30 : 17*60+45;
@@ -498,8 +500,8 @@ details[open] summary::after{content:"–"}
     r.notes.unshift(why);
 
     // Catnap option when bedtime would be very early on a well-slept day
-    if(d.dayType==="home" && lastWake <= 15*60+45 && total >= 165 && lastWake+win < 18*60){
-      r.notes.push({alt:true, text:"Other option: a 20–30 minute catnap done by 4:45, then crib around 7:00. Only if he goes down easily."});
+    if(d.dayType==="home" && naps.length===2 && lastWake <= 14*60+15 && lastWake+win < 17*60+45){
+      r.notes.push({alt:true, text:"Nap 2 ended early enough for a 20–30 minute catnap, done by 4:15. Only if he goes down easily; otherwise take the early bedtime."});
     }
     if(!quiet && d.dayType!=="stgeorge" && lastWake < nowMin() && nowMin()-lastWake > win+10 && crib>=nowMin()){
       // nothing
