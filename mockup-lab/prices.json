@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "note": "dealer costs = SanMar myPrice; base covers through XL; weekly task refreshes the 15 stalest styles",
   "styles": {
     "1717": {
@@ -398,7 +398,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 3.39,
@@ -420,7 +420,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 3.49,
@@ -444,7 +444,7 @@
         "6XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 4.03,
@@ -467,7 +467,7 @@
         "3XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 3.47,
@@ -487,7 +487,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 2.82,
@@ -510,23 +510,23 @@
         "6XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "white": {
-          "base": 2.67,
-          "2XL": 4.3,
-          "3XL": 5.48,
-          "4XL": 5.48,
-          "5XL": 5.48,
-          "6XL": 5.48
+          "base": 2.35,
+          "2XL": 5.67,
+          "3XL": 7.48,
+          "4XL": 7.48,
+          "5XL": 7.48,
+          "6XL": 7.48
         },
         "color": {
-          "base": 3.02,
-          "2XL": 4.96,
-          "3XL": 6.26,
-          "4XL": 6.26,
-          "5XL": 6.26,
-          "6XL": 6.26
+          "base": 2.35,
+          "2XL": 4.92,
+          "3XL": 6.66,
+          "4XL": 6.66,
+          "5XL": 6.66,
+          "6XL": 6.66
         }
       }
     },
@@ -543,23 +543,23 @@
         "6XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "white": {
           "base": 1.86,
-          "2XL": 3.41,
-          "3XL": 4.52,
-          "4XL": 4.52,
-          "5XL": 4.52,
-          "6XL": 4.52
+          "2XL": 4.85,
+          "3XL": 6.06,
+          "4XL": 6.06,
+          "5XL": 6.06,
+          "6XL": 6.06
         },
         "color": {
-          "base": 2.06,
-          "2XL": 3.89,
-          "3XL": 4.97,
-          "4XL": 4.97,
-          "5XL": 4.97,
-          "6XL": 4.97
+          "base": 1.99,
+          "2XL": 3.75,
+          "3XL": 4.81,
+          "4XL": 4.81,
+          "5XL": 4.81,
+          "6XL": 6.27
         }
       }
     },
@@ -576,23 +576,23 @@
         "6XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "white": {
           "base": 4.6,
-          "2XL": 6.15,
-          "3XL": 7.95,
-          "4XL": 7.95,
-          "5XL": 7.95,
-          "6XL": 7.95
+          "2XL": 8.62,
+          "3XL": 10.58,
+          "4XL": 10.58,
+          "5XL": 10.58,
+          "6XL": 10.58
         },
         "color": {
           "base": 5.79,
-          "2XL": 7.31,
-          "3XL": 8.95,
-          "4XL": 8.95,
-          "5XL": 8.95,
-          "6XL": 8.95
+          "2XL": 9.62,
+          "3XL": 12,
+          "4XL": 12,
+          "5XL": 12,
+          "6XL": 12
         }
       }
     },
@@ -610,7 +610,7 @@
         "6XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 3.99,
@@ -634,7 +634,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 6.16,
@@ -656,7 +656,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 13.17,
@@ -1037,7 +1037,7 @@
         "4/5X"
       ],
       "verified": true,
-      "checked": "2026-10-26",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 12.08,
@@ -1547,7 +1547,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-14",
       "costs": {
         "color": {
           "base": 4.39,
@@ -1568,7 +1568,7 @@
         "4XL"
       ],
       "verified": true,
-      "checked": "2026-10-14",
+      "checked": "2026-12-14",
       "costs": {
         "white": {
           "base": 6.44,
@@ -1940,7 +1940,24 @@
         "4XL",
         "5XL"
       ],
-      "verified": false
+      "verified": true,
+      "checked": "2026-12-14",
+      "costs": {
+        "white": {
+          "base": 1.99,
+          "2XL": 3.75,
+          "3XL": 4.96,
+          "4XL": 4.96,
+          "5XL": 4.96
+        },
+        "color": {
+          "base": 1.99,
+          "2XL": 3.95,
+          "3XL": 5.18,
+          "4XL": 5.18,
+          "5XL": 5.18
+        }
+      }
     },
     "6030": {
       "sizes": [
