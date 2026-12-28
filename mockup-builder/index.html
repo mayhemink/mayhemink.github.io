@@ -47,6 +47,7 @@ main[data-step=finish] #side{display:grid;gap:12px}#side>.main{width:100%;min-he
 dialog{border:0;border-radius:10px;background:var(--card);color:var(--ink);padding:24px;width:min(520px,94vw);max-height:88vh}dialog.wide{width:min(1000px,94vw)}dialog::backdrop{background:rgba(8,10,12,.6)}dialog .head{margin-bottom:10px;align-items:center}
 .igrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}.pickrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pickrow span{flex:1 1 120px}
 .cmp{display:flex;gap:22px;overflow-x:auto;align-items:flex-end;padding:18px 2px}.cmp svg{background:#D3D9DD;border-radius:8px;padding:8px;box-sizing:content-box}.cmp figure{margin:0;flex:none;text-align:center}
+.white{margin-top:10px}.white .seg{margin:6px 0 4px}.pickart{position:relative;width:fit-content;max-width:100%;margin:14px auto;background:#8C949A;border-radius:6px}.pickart img{display:block;max-width:100%;max-height:60vh}.pickart button{position:absolute;translate:-50% -50%;width:44px;height:44px;padding:0;border:0;background:none!important;box-shadow:none!important;display:grid;place-items:center}.pickart button::before{content:"";width:20px;height:20px;border-radius:50%;background:#0E0F10;border:2px solid #fff}.pickart button[aria-pressed=true]::before{background:#fff;border:4px solid #1F7FC4}
 ol.do{padding-left:22px}ol.do li{margin:14px 0}ol.do button{margin-top:8px}code{display:block;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-top:8px;overflow-wrap:anywhere;font:15px/1.5 Archivo,sans-serif}.acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 .film{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.film img{width:110px;max-height:110px;object-fit:contain;background:#8C949A;border-radius:6px;padding:8px}.film strong{overflow-wrap:anywhere}.warnt{color:light-dark(#7A5600,#F0CF6A)}#said{font-weight:600;min-height:1.5em;margin:10px 0}
 #toast{position:fixed;bottom:86px;left:50%;translate:-50%;background:#0E0F10;color:#fff;padding:8px 8px 8px 18px;border-radius:8px;display:flex;gap:14px;align-items:center;z-index:9}#toast button{background:none;color:#9CCBEA;border-color:#4a5157}
@@ -411,7 +412,7 @@ const tick=()=>new Promise(r=>setTimeout(r,0));
 async function filmArt(a){
   let c;
   if(a.file)c=(await readArt(a.file,4000)).c;else c=copy(a.src);
-  if(!hasTransparency(c)&&borderMostlyWhite(c)&&a.bg==='remove'){const k=copy(c);knockoutBorderWhite(k,24);if(alphaBBox(k)){defringeWhite(k);c=k}}
+  if(!hasTransparency(c)&&borderMostlyWhite(c)&&a.bg==='remove')c=cleanWhite(c,a).c;
   return trimCanvas(c);
 }
 /* sort every pixel into one ink, or a measured mix of two where they meet */
@@ -615,7 +616,7 @@ function match(r,g,b){
 }
 /* ---- artwork ---- */
 function artUrl(a,dark){
-  const as=a.assign.map(x=>{const r=res(x,dark);return {idx:r.idx??0,off:!!r.off}}),key=a.id+a.bg+as.map(x=>x.idx+(x.off?'x':'')).join();
+  const as=a.assign.map(x=>{const r=res(x,dark);return {idx:r.idx??0,off:!!r.off}}),key=a.id+a.bg+a.white+JSON.stringify(a.flip)+as.map(x=>x.idx+(x.off?'x':'')).join();
   if(!urls.has(key)){
     if(urls.size>60){urls.forEach(u=>URL.revokeObjectURL(u));urls.clear()}
     const b=atob(recolorArt(a.small,a.inks,as,false,false).toDataURL('image/png').split(',')[1]),u=new Uint8Array(b.length);
@@ -626,9 +627,33 @@ function artUrl(a,dark){
 }
 const shrink=(c,m)=>{const k=Math.min(1,m/Math.max(c.width,c.height)),t=document.createElement('canvas');t.width=Math.max(1,Math.round(c.width*k));t.height=Math.max(1,Math.round(c.height*k));t.getContext('2d').drawImage(c,0,0,t.width,t.height);return t};
 const copy=c=>shrink(c,1e9);
+/* white areas closed in by the art, such as the hole in an "A": numbered, each with a point well inside it */
+function whiteAreas(c){
+  const w=c.width,h=c.height,d=c.getContext('2d',{willReadFrequently:true}).getImageData(0,0,w,h).data,lab=new Int32Array(w*h),q=new Int32Array(w*h),list=[],min=Math.max(6,w*h*.00001);
+  const white=i=>{const p=i*4;return d[p+3]>200&&d[p]>=231&&d[p+1]>=231&&d[p+2]>=231};
+  for(let s=0;s<w*h;s++){if(lab[s]||!white(s))continue;const n=list.length+1;let a=0,b=0;q[b++]=s;lab[s]=n;
+    while(a<b){const i=q[a++],x=i%w;for(const j of [x?i-1:-1,x<w-1?i+1:-1,i-w,i+w])if(j>=0&&j<w*h&&!lab[j]&&white(j)){lab[j]=n;q[b++]=j}}
+    let best=-1,at=s;for(let k=0;k<b;k++){const i=q[k];if(i%w&&lab[i-1]===n)continue;let e=i;while(e%w<w-1&&lab[e+1]===n)e++;if(e-i>best){best=e-i;at=i+((e-i)>>1)}}
+    list.push({n:b,big:b>=min,at:[(at%w+.5)/w,(Math.floor(at/w)+.5)/h]})}
+  return {lab,list,w,h};
+}
+const areaAt=(z,[x,y])=>z.lab[Math.min(z.h-1,Math.floor(y*z.h))*z.w+Math.min(z.w-1,Math.floor(x*z.w))];
+/* take the white page off, then the white inside unless it should print */
+function cleanWhite(c,a){
+  const k=copy(c);knockoutBorderWhite(k,24);if(!alphaBBox(k))return {c,areas:null};
+  const z=whiteAreas(k),print=z.list.map(()=>a.white==='print');(a.flip||[]).forEach(p=>{const n=areaAt(z,p);if(n)print[n-1]=!print[n-1]});
+  if(print.some(v=>!v)){const g=k.getContext('2d'),im=g.getImageData(0,0,k.width,k.height);let left=0;
+    for(let i=0;i<z.lab.length;i++){if(z.lab[i]&&!print[z.lab[i]-1])im.data[i*4+3]=0;else if(im.data[i*4+3])left++}
+    if(left)g.putImageData(im,0,0)}
+  defringeWhite(k);return {c:k,areas:z.list.map((l,i)=>({...l,print:print[i]})).filter(l=>l.big)};
+}
+/* new cleanup can change the ink list: keep the choices already made for colors that are still there */
+function redo(a){const was=a.inks,set=a.assign;process(a);a.assign=a.inks.map(k=>{let b=-1,bd=900;was.forEach((o,i)=>{const e=(o.r-k.r)**2+(o.g-k.g)**2+(o.b-k.b)**2;if(e<bd){bd=e;b=i}});return b<0?{idx:match(k.r,k.g,k.b),dark:null}:set[b]});J.prints.forEach(p=>{if(p.art===a.id)p.w=fit(a,p.w)})}
+const change=(id,f)=>{const i=J.arts.findIndex(a=>a.id===id),a={...J.arts[i]};f(a);redo(a);J.arts[i]=a;return a};
 function process(a){
+  a.areas=null;
   let c=copy(a.src);a.hasBg=!hasTransparency(c)&&borderMostlyWhite(c);
-  if(a.hasBg&&a.bg==='remove'){knockoutBorderWhite(c,24);if(alphaBBox(c))defringeWhite(c);else c=copy(a.src)}
+  if(a.hasBg&&a.bg==='remove'){const r=cleanWhite(c,a);c=r.c;a.areas=r.areas}
   c=trimCanvas(c);a.w=c.width;a.h=c.height;a.small=shrink(c,900);a.inks=detectInks(a.small);
   if(!a.inks.length)a.inks=[{r:0,g:0,b:0,hex:'#000000',pct:100}];
 }
@@ -654,7 +679,7 @@ async function readArt(f,max=2400){
   try{const i=await imgFrom(u),k=Math.min(1,max/Math.max(i.naturalWidth,i.naturalHeight));c.width=i.naturalWidth*k;c.height=i.naturalHeight*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height)}finally{URL.revokeObjectURL(u)}
   return {c,vector:svg};
 }
-function newArt(name,c,vector){const a={id:uid(),name,src:c,vector,bg:'remove'};process(a);a.assign=autoAssign(a);return a}
+function newArt(name,c,vector){const a={id:uid(),name,src:c,vector,bg:'remove',white:'shirt',flip:[]};process(a);a.assign=autoAssign(a);return a}
 function addPrint(a,side){
   const used=J.prints.map(p=>p.loc),loc=Object.keys(LOCS).find(k=>LOCS[k].side===side&&!used.includes(k));
   if(!loc){msg=`Both ${side} spots are taken. Remove one first.`;return false}
@@ -727,6 +752,7 @@ art:()=>`<h1>Add the artwork</h1><p class="lead">Drop it on the side it prints o
     <div class="pbody"><div class="row head"><div><h2>${L.n}</h2><p>${esc(a.name)}</p></div>${btn('rmPrint','Remove',`data-v="${p.id}"`)}</div>
     <div class="seg" role="group" aria-label="Where it prints">${Object.entries(LOCS).map(([k,l])=>btn('loc',l.n,`data-v="${k}" data-p="${p.id}" aria-pressed="${p.loc===k}" ${p.loc!==k&&J.prints.some(x=>x.loc===k)?'disabled title="Already used in this job"':''}`)).join('')}</div>
     <div class="size"><label for="w-${p.id}">Width in inches</label><input type="range" aria-label="Print width slider" min=".5" max="${fit(a,MAXW)}" step=".25" value="${p.w}" data-w="${p.id}"><input id="w-${p.id}" type="number" min=".5" max="${fit(a,MAXW)}" step=".25" value="${p.w}" data-w="${p.id}"><output>${num(p.w*ratio(a))} in tall</output></div>
+    ${a.areas?.length?`<div class="white"><strong>White inside the art</strong><div class="seg" role="group" aria-label="White inside the art">${btn('white','Shirt shows through',`data-v="shirt" data-art="${a.id}" aria-pressed="${a.areas.every(x=>!x.print)}"`)}${btn('white','Print it white',`data-v="print" data-art="${a.id}" aria-pressed="${a.areas.every(x=>x.print)}"`)}${a.areas.length>1?btn('areas','Choose areas',`data-v="${a.id}" aria-pressed="${a.areas.some(x=>x.print)&&a.areas.some(x=>!x.print)}"`):''}</div></div>`:''}
     <details ${p.drop!==null?'open':''}><summary>More options</summary><div class="opts">
       <label for="d-${p.id}">Inches below the ${L.side==='front'?'collar':'collar or hood'}</label><input id="d-${p.id}" type="number" min="0" max="15" step=".25" value="${p.drop??''}" placeholder="Shop standard" data-d="${p.id}">
       ${a.hasBg?btn('bg',a.bg==='remove'?'Put the white background back':'Remove the white background',`data-v="${a.id}"`):''}
@@ -790,12 +816,12 @@ const side=()=>{$('#side').innerHTML=preview();nav();save()};
 function render(){$('#work').innerHTML=V[J.step]();$('main').dataset.step=J.step;side()}
 /* ---- remembering the job on this computer ---- */
 const KEY='mayhem.mockup-builder.v1';let saveT;
-const pack=()=>JSON.stringify({...J,arts:J.arts.map(a=>({id:a.id,name:a.name,vector:a.vector,bg:a.bg,assign:a.assign,src:a.data||(a.data=shrink(a.src,1400).toDataURL('image/png')),fw:a.src.width}))});
+const pack=()=>JSON.stringify({...J,arts:J.arts.map(a=>({id:a.id,name:a.name,vector:a.vector,bg:a.bg,white:a.white,flip:a.flip,assign:a.assign,src:a.data||(a.data=shrink(a.src,1400).toDataURL('image/png')),fw:a.src.width}))});
 function save(){clearTimeout(saveT);saveT=setTimeout(()=>{try{localStorage.setItem(KEY,pack())}catch(e){try{localStorage.removeItem(KEY)}catch(_){}}},500)}
 async function load(t){
   const d=JSON.parse(t),arts=[];
   for(const a of d.arts){const i=await imgFrom(a.src),c=document.createElement('canvas'),k=(a.fw||i.width)/i.width;c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);
-    const n={id:a.id,name:a.name,vector:a.vector,bg:a.bg,src:c,data:a.src,reloaded:true};n.file=await getFile(a.id)||undefined;process(n);n.assign=a.assign.length===n.inks.length?a.assign:autoAssign(n);arts.push(n)}
+    const n={id:a.id,name:a.name,vector:a.vector,bg:a.bg,white:a.white||'shirt',flip:a.flip||[],src:c,data:a.src,reloaded:true};n.file=await getFile(a.id)||undefined;process(n);n.assign=a.assign.length===n.inks.length?a.assign:autoAssign(n);arts.push(n)}
   J={...fresh(),...d,arts};adding=!J.garments.length;
 }
 /* ---- undo ---- */
@@ -806,6 +832,11 @@ const prune=()=>{J.arts=J.arts.filter(a=>J.prints.some(p=>p.art===a.id))};
 /* ---- dialogs ---- */
 function dialog(h,cls=''){const d=$('#dlg');d.className=cls;d.innerHTML=h;if(!d.open)d.showModal()}
 const dh=t=>`<div class="row head"><h2>${t}</h2>${btn('close','Close')}</div>`;
+/* the art before trimming, with a button over each white area */
+function areaPick(a){
+  const v=cleanWhite(shrink(a.src,1000),a).c;
+  return `<img src="${v.toDataURL()}" alt="${esc(a.name)}">`+a.areas.map((x,i)=>btn('area','',`data-v="${i}" data-art="${a.id}" aria-pressed="${x.print}" aria-label="White area ${i+1}, ${x.print?'prints white':'shirt shows through'}" style="left:${(x.at[0]*100).toFixed(2)}%;top:${(x.at[1]*100).toFixed(2)}%"`)).join('');
+}
 let pick=null,handoff=null,filmSet=[];
 const missing=()=>!J.customer.trim()?'Add a customer name on the Job step first.':!shirts().length?'Pick a garment and a color first.':!J.prints.length?'Add the artwork first.':'';
 const said=t=>{const e=$('#said');if(e)e.textContent=t};
@@ -830,7 +861,10 @@ const A={
   rmPrint:v=>removing('Print removed',()=>{J.prints=J.prints.filter(p=>p.id!==v);prune()}),
   loc:(v,e)=>{const p=J.prints.find(x=>x.id===e.dataset.p);if(p.loc===v)return;p.loc=v;p.w=fit(artOf(p),LOCS[v].w);p.drop=null;J.side=LOCS[v].side;render()},
   dup:v=>{const p=J.prints.find(x=>x.id===v);addPrint(artOf(p),LOCS[p.loc].side==='front'?'back':'front');render()},
-  bg:v=>{const i=J.arts.findIndex(a=>a.id===v),a={...J.arts[i]};a.bg=a.bg==='remove'?'keep':'remove';process(a);a.assign=autoAssign(a);J.arts[i]=a;J.prints.forEach(p=>{if(p.art===v)p.w=fit(a,p.w)});render()},
+  bg:v=>{change(v,a=>{a.bg=a.bg==='remove'?'keep':'remove'});render()},
+  white:(v,e)=>{change(e.dataset.art,a=>{a.white=v;a.flip=[]});render()},
+  areas:v=>{const a=J.arts.find(x=>x.id===v);dialog(`${dh('White areas in the art')}<p>Tap a dot to switch that area. A white dot prints white. A black dot lets the shirt show through.</p><div class="pickart">${areaPick(a)}</div>`,'wide')},
+  area:(v,e)=>{const a=J.arts.find(x=>x.id===e.dataset.art),at=a.areas[v].at,n=change(a.id,b=>{const k=b.flip.findIndex(p=>p[0]===at[0]&&p[1]===at[1]);b.flip=k<0?[...b.flip,at]:b.flip.filter((_,i)=>i!==k)});$('#dlg .pickart').innerHTML=areaPick(n);render();$(`#dlg .pickart [data-v="${v}"]`)?.focus()},
   ink:(v,e)=>{const a=J.arts.find(x=>x.id===v),i=+e.dataset.n,d=e.dataset.d==='1',r=res(a.assign[i],d);pick={a,i,d,k:a.inks[i],cur:r.off?-1:r.idx};
     dialog(`${dh('Choose an ink')}<div class="pickrow"><i class="src" style="background:${pick.k.hex}"></i><span>Color in the art</span>${btn('setInk',"Don't print this color",'data-v="-1"')}${btn('setInk','Use the closest match',`data-v="${match(pick.k.r,pick.k.g,pick.k.b)}"`)}</div><label for="inkq">Find an ink</label><input id="inkq" placeholder="Name or Pantone number" autocomplete="off"><div id="inklist">${inkList()}</div>`,'wide');$('#inkq').focus()},
   setInk:v=>{const {a,i,d}=pick,b=J.arts.find(x=>x.id===a.id);setAssign(b,i,d,+v);$('#dlg').close();render()},
