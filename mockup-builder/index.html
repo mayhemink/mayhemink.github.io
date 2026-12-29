@@ -48,6 +48,9 @@ dialog{border:0;border-radius:10px;background:var(--card);color:var(--ink);paddi
 .igrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}.pickrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pickrow span{flex:1 1 120px}
 .cmp{display:flex;gap:22px;overflow-x:auto;align-items:flex-end;padding:18px 2px}.cmp svg{background:#D3D9DD;border-radius:8px;padding:8px;box-sizing:content-box}.cmp figure{margin:0;flex:none;text-align:center}
 .white{margin-top:10px}.white .seg{margin:6px 0 4px}.pickart{position:relative;width:fit-content;max-width:100%;margin:14px auto;background:#8C949A;border-radius:6px}.pickart img{display:block;max-width:100%;max-height:60vh}.pickart button{position:absolute;translate:-50% -50%;width:44px;height:44px;padding:0;border:0;background:none!important;box-shadow:none!important;display:grid;place-items:center}.pickart button::before{content:"";width:20px;height:20px;border-radius:50%;background:#0E0F10;border:2px solid #fff}.pickart button[aria-pressed=true]::before{background:#fff;border:4px solid #1F7FC4}
+dialog:focus-visible{outline:0}dialog.edit{width:96vw;max-width:1500px;height:94vh;max-height:94vh}dialog.edit[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px}.ed{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:18px;min-height:0}.ewrap{overflow:auto;border-radius:8px;border:1px solid var(--line);display:grid;cursor:crosshair;touch-action:none;user-select:none}.ebox{position:relative;margin:auto}.ebox canvas{display:block}#eband{position:absolute;border:2px solid #4B9CD3;background:rgba(75,156,211,.2);pointer-events:none}
+#epanel{overflow-y:auto;display:grid;grid-auto-rows:max-content;gap:10px;align-content:start;padding:3px}.mix{display:grid;gap:8px;padding:12px;background:var(--soft);border-radius:8px}#epanel .mix h3{margin:0}#epanel h3{margin:8px 0 6px}#epanel .dots{justify-content:flex-start;margin:0}#epanel .main small{color:inherit}.efoot{align-items:center}.efoot p{flex:1;margin:0!important}
+@media(max-width:760px){.ed{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}#epanel{max-height:36vh}}
 ol.do{padding-left:22px}ol.do li{margin:14px 0}ol.do button{margin-top:8px}code{display:block;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-top:8px;overflow-wrap:anywhere;font:15px/1.5 Archivo,sans-serif}.acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 .film{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.film img{width:110px;max-height:110px;object-fit:contain;background:#8C949A;border-radius:6px;padding:8px}.film strong{overflow-wrap:anywhere}.warnt{color:light-dark(#7A5600,#F0CF6A)}#said{font-weight:600;min-height:1.5em;margin:10px 0}
 #toast{position:fixed;bottom:86px;left:50%;translate:-50%;background:#0E0F10;color:#fff;padding:8px 8px 8px 18px;border-radius:8px;display:flex;gap:14px;align-items:center;z-index:9}#toast button{background:none;color:#9CCBEA;border-color:#4a5157}
@@ -415,6 +418,7 @@ const tick=()=>new Promise(r=>setTimeout(r,0));
 async function filmArt(a){
   let c;
   if(a.file)c=(await readArt(a.file,4000)).c;else c=copy(a.src);
+  if(a.hasBg&&hasTransparency(c)){const g=c.getContext('2d');g.globalCompositeOperation='destination-over';g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height)} /* job saved when PDFs still opened on a white page */
   if(!hasTransparency(c)&&borderMostlyWhite(c)&&a.bg==='remove')c=cleanWhite(c,a).c;
   return trimCanvas(c);
 }
@@ -594,6 +598,134 @@ async function park(r){
   try{const u=await fetch('https://mayhem-ops-state.autumn-mountain-14c6.workers.dev/handoff?id='+encodeURIComponent(r.tag),{method:'POST',headers:{'X-Ops-Key':k,'Content-Type':'application/zip'},body:r.blob});return u.ok?(await u.json()).list||null:null}catch(e){return null}
 }
 
+/* ===== ART EDITOR =====
+   Works on the picture, so any file type can be edited. The art is split into pieces (touching pixels of one color).
+   Each pixel remembers the one or two pieces it is made of, so a piece can be taken out or recolored without leaving a fringe. */
+let E=null;
+function findPieces(c,inks){
+  const S=sortPixels(c,inks),{W,H,A,B,T,al}=S,N=W*H,dom=new Uint8Array(N).fill(255),share=new Uint8Array(N).fill(255),lab=new Int32Array(N),two=new Int32Array(N),q=new Int32Array(N),list=[null];
+  for(let i=0;i<N;i++)if(al[i]){const a=B[i]===255||T[i]>=128;dom[i]=a?A[i]:B[i];if(B[i]!==255)share[i]=a?T[i]:255-T[i]}
+  const near=(i,f)=>{const x=i%W;if(x)f(i-1);if(x<W-1)f(i+1);if(i>=W)f(i-W);if(i<N-W)f(i+W)};
+  for(let s=0;s<N;s++){if(lab[s]||dom[s]===255)continue;const id=list.length,k=dom[s];let a=0,b=0,x0=W,y0=H,x1=0,y1=0,core=0;q[b++]=s;lab[s]=id;
+    while(a<b){const i=q[a++],x=i%W,y=(i-x)/W;let same=0;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;
+      near(i,j=>{if(dom[j]===k){same++;if(!lab[j]){lab[j]=id;q[b++]=j}}});if(same===4)core++}
+    list.push({ink:k,n:b,core,box:[x0,y0,x1,y1],at:s})}
+  /* slivers along an edge belong to the shape they touch most */
+  const tiny=Math.max(12,N*3e-6),into=new Int32Array(list.length);
+  list.forEach((p,id)=>{if(!p||(p.n>=tiny&&p.core>p.n*.04))return;const cnt=new Map,[x0,y0,x1,y1]=p.box;
+    for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const i=y*W+x;if(lab[i]===id)near(i,j=>{const l=lab[j];if(l&&l!==id)cnt.set(l,(cnt.get(l)||0)+1)})}
+    let m=0;cnt.forEach((v,l)=>{const o=list[l];if(v>m&&o.n>p.n){m=v;into[id]=l}})});
+  const root=id=>{while(into[id])id=into[id];return id};
+  list.forEach((p,id)=>{if(p&&into[id]){const o=list[root(id)].box;o[0]=Math.min(o[0],p.box[0]);o[1]=Math.min(o[1],p.box[1]);o[2]=Math.max(o[2],p.box[2]);o[3]=Math.max(o[3],p.box[3])}});
+  for(let i=0;i<N;i++)if(lab[i]&&into[lab[i]])lab[i]=root(lab[i]);
+  for(let i=0;i<N;i++){if(!al[i]||B[i]===255)continue;const want=dom[i]===A[i]?B[i]:A[i],x=i%W,y=(i-x)/W;let bd=99;
+    for(let v=-3;v<4;v++)for(let u=-3;u<4;u++){const X=x+u,Y=y+v,d=u*u+v*v;if(d<bd&&X>=0&&Y>=0&&X<W&&Y<H){const j=Y*W+X;if(lab[j]!==lab[i]&&dom[j]===want){bd=d;two[i]=lab[j]}}}}
+  return {W,H,al,share,lab,two,list,into};
+}
+const inkRgb=id=>{const k=E.a.inks[E.list[id].ink];return [k.r,k.g,k.b]},nowRgb=id=>E.st[id]?E.st[id].c:inkRgb(id);
+const live=id=>id&&!(E.st[id]&&!E.st[id].c),rootOf=id=>{while(E.st[id]?.h)id=E.st[id].h;return id};
+const family=id=>{const r=rootOf(id),o=[r];E.st.forEach((s,k)=>{if(s?.h&&k!==r&&rootOf(k)===r)o.push(k)});return o};
+/* redraw the pixels around the pieces that changed */
+function repaint(ids){
+  const {W,H,lab,two,share,al,st}=E;let x0=W,y0=H,x1=0,y1=0;ids.forEach(id=>{const b=E.list[id].box;x0=Math.min(x0,b[0]);y0=Math.min(y0,b[1]);x1=Math.max(x1,b[2]);y1=Math.max(y1,b[3])});
+  x0=Math.max(0,x0-4);y0=Math.max(0,y0-4);x1=Math.min(W-1,x1+4);y1=Math.min(H-1,y1+4);if(x1<x0)return;
+  const g=E.cv.getContext('2d'),w=x1-x0+1,im=E.base.getContext('2d').getImageData(x0,y0,w,y1-y0+1),d=im.data;
+  for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const i=y*W+x,p=lab[i];if(!p)continue;const r=two[i],sp=st[p],sr=r?st[r]:0;const o=((y-y0)*w+x-x0)*4;
+    /* pixels just outside a changed shape can carry a trace of its color */
+    if(!sp&&!sr){if(!r&&[i-1,i+1,i-2,i+2,i-W,i+W,i-2*W,i+2*W].some(j=>lab[j]!==p&&st[lab[j]])){const c=inkRgb(p);d[o]=c[0];d[o+1]=c[1];d[o+2]=c[2]}continue}
+    const t=r?share[i]/255:1,a=sp?sp.c:inkRgb(p),b=r?(sr?sr.c:inkRgb(r)):null,ta=a?t:0,tb=b?1-t:0,s=ta+tb;
+    if(!s){d[o+3]=0;continue}for(let k=0;k<3;k++)d[o+k]=Math.round(((a?a[k]*ta:0)+(b?b[k]*tb:0))/s);d[o+3]=Math.round(al[i]*s)}
+  g.putImageData(im,x0,y0);
+}
+function setPieces(changes){E.hist.push(changes.map(([id])=>[id,E.st[id]]));changes.forEach(([id,s])=>E.st[id]=s);E.sel.clear();E.sure=false;repaint(changes.map(c=>c[0]));editUi()}
+/* the color with the longest shared edge; the open background counts too */
+function around(id,skip){
+  const {W,H,lab}=E,[x0,y0,x1,y1]=E.list[id].box,cnt=new Map;
+  for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){if(lab[y*W+x]!==id)continue;for(const [u,v] of [[-1,0],[1,0],[0,-1],[0,1]]){const X=x+u,Y=y+v,l=X<0||Y<0||X>=W||Y>=H?0:lab[Y*W+X];if(l!==id&&!skip.has(l)){const k=live(l)?rootOf(l):0;if(!skip.has(k))cnt.set(k,(cnt.get(k)||0)+1)}}}
+  return cnt;
+}
+function editDraw(){
+  const v=$('#ecv');if(!v)return;const {W,H,lab}=E,dw=Math.round(Math.min(W,1300*E.zoom)),dh=Math.round(H*dw/W);if(v.width!==dw){v.width=dw;v.height=dh}
+  const x=v.getContext('2d');x.clearRect(0,0,dw,dh);x.imageSmoothingQuality='high';x.drawImage(E.cv,0,0,dw,dh);
+  const f=new Uint8Array(E.list.length);if(live(E.hov))family(E.hov).forEach(i=>f[i]=1);E.sel.forEach(i=>f[i]=2);if(!f.some(Boolean))return;
+  const m=new Uint8Array(dw*dh),k=W/dw,im=x.getImageData(0,0,dw,dh),d=im.data;
+  for(let j=0;j<dh;j++){const row=Math.min(H-1,((j+.5)*k)|0)*W;for(let i=0;i<dw;i++)m[j*dw+i]=f[lab[row+Math.min(W-1,((i+.5)*k)|0)]]}
+  for(let j=0;j<dh;j++)for(let i=0;i<dw;i++){const n=j*dw+i,s=m[n];if(!s)continue;const e=!i||!j||i>dw-3||j>dh-3||m[n-1]!==s||m[n+1]!==s||m[n-dw]!==s||m[n+dw]!==s||m[n+2]!==s||(j<dh-2&&m[n+2*dw]!==s),o=n*4,t=e?1:s===2?((i+j)%12<6?.75:.35):.18;
+    d[o]+=(31-d[o])*t;d[o+1]+=(127-d[o+1])*t;d[o+2]+=(214-d[o+2])*t;d[o+3]=255}
+  x.putImageData(im,0,0);
+}
+const swatch=(act,rgb,label,extra='')=>btn(act,`<i style="background:rgb(${rgb})"></i>`,`data-v="${rgb}" aria-label="${esc(label)}" title="${esc(label)}" ${extra}`);
+const colorName=c=>inkName(match(...c));
+function artColors(){const o=new Map;E.list.forEach((p,id)=>{if(p&&!E.into[id]&&live(id)){const c=nowRgb(id),k=c.join();o.set(k,(o.get(k)||0)+p.n)}});return [...o].filter(x=>x[1]>E.W*E.H*2e-5).sort((a,b)=>b[1]-a[1]).map(x=>x[0].split(',').map(Number))}
+function editUi(){
+  editDraw();const n=new Set([...E.sel].map(rootOf)).size,cols=artColors(),off=n?'':'disabled',more=[[255,255,255],[0,0,0]].filter(c=>!cols.some(k=>k.every((v,i)=>Math.abs(v-c[i])<14)));
+  const mixed=E.mix?cols.filter(c=>E.mix.has(c.join())):[];
+  const dots=(act,list,label,extra=()=>'')=>`<div class="dots">${list.map(c=>swatch(act,c,label(c),extra(c))).join('')}</div>`;
+  $('#epanel').innerHTML=E.mix?`<div class="mix"><h3>Combine colors</h3><p>Pick two or more.</p>${dots('eMixPick',cols,colorName,c=>`aria-pressed="${E.mix.has(c.join())}"`)}
+    ${mixed.length>1?`<p>Turn them all into:</p>${dots('eMixTo',mixed,c=>`Turn them all into ${colorName(c)}`)}`:''}${btn('eMix','Never mind')}</div>`
+  :`<p id="ecount" role="status"><strong>${n?`${n} shape${n>1?'s':''} picked`:'Nothing picked yet'}</strong></p>
+    ${btn('eRemove','Remove<small>The shirt shows through</small>',off,'main')}${btn('eFill','Fill it in<small>Takes the color around it</small>',off)}
+    <div><h3>Change its color</h3>${dots('eColor',[...cols,...more],c=>`Make it ${colorName(c)}`,()=>off)}</div>
+    <div><h3>Pick every shape in a color</h3>${dots('ePick',cols,c=>`Pick all ${colorName(c)}`)}</div>
+    ${cols.length>1?btn('eMix','Combine colors<small>Turn two or more into one ink</small>'):''}
+    <div class="seg">${btn('eClear','Clear picks',off)}${btn('eUndo','Undo',E.hist.length?'':'disabled')}${btn('eReset','Start over',E.hist.length||E.a.from?'':'disabled')}</div>`;
+}
+async function openEditor(p,orig){
+  const a=orig||artOf(p),say=working('Opening the art');say('Finding the shapes. This can take a few seconds.');await new Promise(r=>setTimeout(r,40));
+  const c=shrink(await filmArt(a),3200);await tick();
+  const f=findPieces(c,a.inks),s=current();
+  E={...f,a,p:p.id,base:c,cv:copy(c),st:Array(f.list.length),sel:new Set,hov:0,hist:[],zoom:1,shirt:s?.hex||'',onShirt:!!s,reset:!!orig,sure:false};
+  const L=LOCS[p.loc],shared=J.prints.some(x=>x.id!==p.id&&x.art===p.art);
+  dialog(`<div class="row head"><div><h2>Edit the ${L.n.toLowerCase()} art</h2><p>Click a shape, or drag a box around several.${shared?` Only the ${L.n.toLowerCase()} changes.`:''}</p></div>
+    <div class="seg">${btn('eZoom','−','data-v="-1" aria-label="Zoom out"')}${btn('eZoom','+','data-v="1" aria-label="Zoom in"')}${s?btn('eBack','Show on grey'):''}</div></div>
+    <div class="ed"><div class="ewrap" style="background:${E.onShirt?E.shirt:'#8C949A'}"><div class="ebox"><canvas id="ecv" role="img" aria-label="The art. Click a shape to pick it."></canvas><div id="eband" hidden></div></div></div><div id="epanel"></div></div>
+    <div class="row efoot"><p id="said" role="status"></p><div class="seg">${btn('eCancel','Cancel')}${btn('eDone','Use this art','','main')}</div></div>`,'edit');
+  const w=$('.ewrap'),v=$('#ecv'),band=$('#eband');E.fit=()=>{const k=Math.min(w.clientWidth/E.W,w.clientHeight/E.H)*.94;v.style.width=E.W*k*E.zoom+'px'};E.fit();editUi();
+  const pt=e=>{const r=v.getBoundingClientRect();return [(e.clientX-r.left)/r.width*E.W,(e.clientY-r.top)/r.height*E.H]};
+  const hit=(x,y,r)=>{let id=0,bd=1e9;x|=0;y|=0;for(let j=-r;j<=r;j++)for(let i=-r;i<=r;i++){const X=x+i,Y=y+j,d=i*i+j*j;if(d<bd&&X>=0&&Y>=0&&X<E.W&&Y<E.H&&live(E.lab[Y*E.W+X])){bd=d;id=E.lab[Y*E.W+X]}}return id};
+  let from=null,to=null;const slack=()=>Math.round(4*E.W/v.getBoundingClientRect().width);
+  w.onpointerdown=e=>{if(e.button||e.offsetX>w.clientWidth&&e.target===w)return;from={c:[e.clientX,e.clientY],p:pt(e)};to=null;w.setPointerCapture(e.pointerId)};
+  w.onpointermove=e=>{if(!from){if(e.pointerType==='mouse'){const h=hit(...pt(e),0);if(rootOf(h||0)!==rootOf(E.hov||0)){E.hov=h;w.style.cursor=h?'pointer':'crosshair';editDraw()}}return}
+    if(!to&&Math.hypot(e.clientX-from.c[0],e.clientY-from.c[1])<6)return;to=pt(e);const r=$('.ebox').getBoundingClientRect();
+    band.hidden=false;band.style.cssText=`left:${Math.min(e.clientX,from.c[0])-r.left}px;top:${Math.min(e.clientY,from.c[1])-r.top}px;width:${Math.abs(e.clientX-from.c[0])}px;height:${Math.abs(e.clientY-from.c[1])}px`};
+  w.onpointerup=()=>{if(!from)return;band.hidden=true;said('');
+    if(to){const x0=Math.min(from.p[0],to[0])-2,x1=Math.max(from.p[0],to[0])+2,y0=Math.min(from.p[1],to[1])-2,y1=Math.max(from.p[1],to[1])+2;let n=0;
+      E.list.forEach((q,id)=>{if(q&&!E.into[id]&&live(id)&&!E.st[id]?.h&&q.box[0]>=x0&&q.box[1]>=y0&&q.box[2]<=x1&&q.box[3]<=y1){family(id).forEach(k=>E.sel.add(k));n++}});if(!n)said('Only shapes fully inside the box get picked. Try a bigger box.')}
+    else{const id=hit(...from.p,slack());if(id){const f=family(id),on=E.sel.has(rootOf(id));f.forEach(k=>on?E.sel.delete(k):E.sel.add(k))}}
+    from=to=null;E.hov=0;editUi()};
+  w.onpointercancel=()=>{from=to=null;band.hidden=true};w.onpointerleave=()=>{if(!from&&E?.hov){E.hov=0;editDraw()}};
+}
+const leaveEditor=()=>{E=null;$('#dlg').close();$('#dlg').innerHTML=''};
+const EDIT={
+  edit:async v=>{try{await openEditor(J.prints.find(p=>p.id===v))}catch(e){console.error(e);E=null;dialog(`${dh("The art didn't open")}<p>Remove it and add the file again.</p>`)}},
+  eRemove:()=>setPieces([...E.sel].map(id=>[id,{c:null}])),
+  eFill:()=>{const ids=[...E.sel],skip=new Set(ids),m=ids.map(id=>[id,around(id,skip)]),all=new Map;m.forEach(([,c])=>c.forEach((v,k)=>all.set(k,(all.get(k)||0)+v)));
+    const top=c=>[...c].sort((a,b)=>b[1]-a[1])[0]?.[0]??0;setPieces(m.map(([id,c])=>{const h=top(c.size?c:all);return [id,h?{c:nowRgb(h),h}:{c:null}]}))},
+  eColor:v=>{const c=v.split(',').map(Number);setPieces([...E.sel].map(id=>[id,{...E.st[id],c}]))},
+  ePick:v=>{E.list.forEach((p,id)=>{if(p&&!E.into[id]&&live(id)&&nowRgb(id).join()===v)E.sel.add(id)});editUi()},
+  eMix:()=>{E.mix=E.mix?null:new Set;editUi();$('#epanel [data-a^=eMix]')?.focus()},
+  eMixPick:v=>{E.mix.has(v)?E.mix.delete(v):E.mix.add(v);editUi();$(`#epanel [data-a=eMixPick][data-v="${v}"]`)?.focus()},
+  eMixTo:v=>{const c=v.split(',').map(Number),ch=[],n=E.mix.size;E.list.forEach((p,id)=>{if(!p||E.into[id]||!live(id))return;const k=nowRgb(id).join();if(k!==v&&E.mix.has(k))ch.push([id,{...E.st[id],c}])});E.mix=null;setPieces(ch);said(`${n} colors are now ${colorName(c)}.`)},
+  eClear:()=>{E.sel.clear();editUi()},
+  eUndo:()=>{const h=E.hist.pop();if(!h)return;h.forEach(([id,s])=>E.st[id]=s);E.sel.clear();repaint(h.map(x=>x[0]));editUi()},
+  eZoom:v=>{const w=$('.ewrap'),x=(w.scrollLeft+w.clientWidth/2)/w.scrollWidth,y=(w.scrollTop+w.clientHeight/2)/w.scrollHeight;E.zoom=Math.max(1,Math.min(6,E.zoom*(v>0?1.5:1/1.5)));E.fit();editDraw();w.scrollTo(x*w.scrollWidth-w.clientWidth/2,y*w.scrollHeight-w.clientHeight/2)},
+  eBack:(v,b)=>{E.onShirt=!E.onShirt;$('.ewrap').style.background=E.onShirt?E.shirt:'#8C949A';b.textContent=E.onShirt?'Show on grey':'Show on the shirt'},
+  eReset:async()=>{const o=E.a.from,p=J.prints.find(x=>x.id===E.p);if(!o){while(E.hist.length)E.hist.pop().forEach(([id,s])=>E.st[id]=s);E.sel.clear();E.cv=copy(E.base);return editUi()}
+    try{const file=o.file||await getFile(o.id)||undefined,src=o.src||(file?(await readArt(file)).c:null);if(!src)return said('The original file is no longer on this computer. Add it again to start over.');
+      const a={id:o.id,name:o.name,vector:o.vector,bg:o.bg,white:o.white,flip:o.flip,src,file};process(a);a.assign=o.assign?.length===a.inks.length?o.assign:autoAssign(a);await openEditor(p,a)}catch(e){console.error(e);said("The original didn't open. Add the file again to start over.")}},
+  eCancel:()=>{if(E.hist.length&&!E.sure){E.sure=true;return said('Your changes are not saved. Press Cancel again to drop them.')}leaveEditor()},
+  eDone:async()=>{
+    const p=J.prints.find(x=>x.id===E.p),a=E.a;if(!E.hist.length&&!E.reset)return leaveEditor();
+    if(!alphaBBox(E.cv))return said("There's nothing left to print. Undo the last change.");
+    undoState=snap();
+    if(!E.hist.length){if(!J.arts.some(x=>x.id===a.id))J.arts.push(a);p.art=a.id;p.w=fit(a,p.w)}
+    else{const c=trimCanvas(copy(E.cv)),blob=await new Promise(r=>c.toBlob(r,'image/png'));
+      const from=a.from||{id:a.id,name:a.name,vector:a.vector,bg:a.bg,white:a.white,flip:a.flip,assign:a.assign,file:a.file,src:a.src};
+      const n={id:uid(),name:a.name,vector:a.vector,bg:'keep',white:'print',flip:[],src:shrink(c,2400),file:new File([blob],'edited.png',{type:'image/png'}),from,inks:a.inks,assign:a.assign};
+      p.art=n.id;J.arts.push(n);redo(n);keepFile(n)}
+    prune();J.side=LOCS[p.loc].side;leaveEditor();render();toast('Art changed')}
+};
+
 const PMS_RGB=PMS.map(p=>{const n=parseInt(p[1].slice(1),16);return [n>>16&255,n>>8&255,n&255]});
 const PIX=Object.fromEntries(PMS.map((p,i)=>[p[0],i])),SHOP=STD_LIST.filter(s=>PIX[s[0]]!=null).map(s=>({i:PIX[s[0]],name:s[1],star:s[2]}));
 const SHOPBY=Object.fromEntries(SHOP.map(s=>[s.i,s]));
@@ -653,11 +785,26 @@ function cleanWhite(c,a){
 /* new cleanup can change the ink list: keep the choices already made for colors that are still there */
 function redo(a){const was=a.inks,set=a.assign;process(a);a.assign=a.inks.map(k=>{let b=-1,bd=900;was.forEach((o,i)=>{const e=(o.r-k.r)**2+(o.g-k.g)**2+(o.b-k.b)**2;if(e<bd){bd=e;b=i}});return b<0?{idx:match(k.r,k.g,k.b),dark:null}:set[b]});J.prints.forEach(p=>{if(p.art===a.id)p.w=fit(a,p.w)})}
 const change=(id,f)=>{const i=J.arts.findIndex(a=>a.id===id),a={...J.arts[i]};f(a);redo(a);J.arts[i]=a;return a};
+/* the colors in the art, read from solid areas: the blur where two colors meet is not an ink */
+function findInks(c){
+  const w=c.width,h=c.height,d=c.getContext('2d',{willReadFrequently:true}).getImageData(0,0,w,h).data,bins=new Map;let solid=0,all=0;
+  const like=(p,q)=>d[q+3]>200&&Math.abs(d[p]-d[q])+Math.abs(d[p+1]-d[q+1])+Math.abs(d[p+2]-d[q+2])<30;
+  for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const p=(y*w+x)*4;if(d[p+3]<128)continue;all++;if(d[p+3]<=200||!like(p,p-4)||!like(p,p+4)||!like(p,p-w*4)||!like(p,p+w*4))continue;solid++;
+    const k=(d[p]>>4)<<8|(d[p+1]>>4)<<4|d[p+2]>>4,b=bins.get(k)||{n:0,r:0,g:0,b:0};b.n++;b.r+=d[p];b.g+=d[p+1];b.b+=d[p+2];bins.set(k,b)}
+  const rough=detectInks(c);if(solid<all*.15)return rough;
+  const out=[],far=(m,k)=>Math.hypot(m.r-k.r,m.g-k.g,m.b-k.b);
+  [...bins.values()].map(b=>({n:b.n,r:b.r/b.n,g:b.g/b.n,b:b.b/b.n})).sort((a,b)=>b.n-a.n).forEach(b=>{const m=out.find(o=>far(o,b)<58);if(!m)return out.push(b);const n=m.n+b.n;['r','g','b'].forEach(k=>m[k]=(m[k]*m.n+b[k]*b.n)/n);m.n=n});
+  const inks=out.filter(m=>m.n/solid>=.01).slice(0,8);
+  /* a color used only in thin lines has no solid area: keep it unless it is a blend of two others */
+  const blend=k=>inks.some((a,i)=>inks.some((b,j)=>{if(j<=i)return false;const x=b.r-a.r,y=b.g-a.g,z=b.b-a.b,t=Math.max(0,Math.min(1,((k.r-a.r)*x+(k.g-a.g)*y+(k.b-a.b)*z)/(x*x+y*y+z*z)));return Math.hypot(k.r-a.r-t*x,k.g-a.g-t*y,k.b-a.b-t*z)<40}));
+  rough.filter(k=>inks.every(m=>far(m,k)>=58)&&!blend(k)).forEach(k=>{if(inks.length<8)inks.push({...k,n:solid*k.pct/100})});
+  return inks.map(m=>({hex:'#'+[m.r,m.g,m.b].map(v=>Math.round(v).toString(16).padStart(2,'0')).join(''),pct:Math.round(m.n/solid*100),r:m.r,g:m.g,b:m.b}));
+}
 function process(a){
   a.areas=null;
   let c=copy(a.src);a.hasBg=!hasTransparency(c)&&borderMostlyWhite(c);
   if(a.hasBg&&a.bg==='remove'){const r=cleanWhite(c,a);c=r.c;a.areas=r.areas}
-  c=trimCanvas(c);a.w=c.width;a.h=c.height;a.small=shrink(c,900);a.inks=detectInks(a.small);
+  c=trimCanvas(c);a.w=c.width;a.h=c.height;a.small=shrink(c,900);a.inks=findInks(a.small);
   if(!a.inks.length)a.inks=[{r:0,g:0,b:0,hex:'#000000',pct:100}];
 }
 const autoAssign=a=>a.inks.map(k=>({idx:match(k.r,k.g,k.b),dark:null}));
@@ -668,7 +815,7 @@ async function readArt(f,max=2400){
     if(!window.pdfjsLib)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';s.onload=ok;s.onerror=no;document.head.append(s)});
     pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
     const pg=await(await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise).getPage(1),v=pg.getViewport({scale:1}),vp=pg.getViewport({scale:max/Math.max(v.width,v.height)});
-    c.width=vp.width;c.height=vp.height;await pg.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;return {c,vector:true};
+    c.width=vp.width;c.height=vp.height;await pg.render({canvasContext:c.getContext('2d'),viewport:vp,background:'rgba(0,0,0,0)'}).promise;return {c,vector:true};
   }
   const svg=/\.svg$/.test(n)||f.type==='image/svg+xml';let blob=f;
   if(!svg&&!/^image\/(png|jpe?g|webp)$/.test(f.type)&&!/\.(png|jpe?g|webp)$/.test(n))throw new Error('type');
@@ -753,7 +900,7 @@ art:()=>`<h1>Add the artwork</h1><p class="lead">Drop it on the side it prints o
   <div class="drops">${['front','back'].map(s=>`<label class="drop" data-drop="${s}"><input type="file" id="file-${s}" data-file="${s}" accept=".pdf,.ai,.svg,.png,.jpg,.jpeg,.webp"><strong>${busy===s?'Opening your file…':`${cap(s)} artwork`}</strong><span>Drop a file or choose one</span><small>PDF, AI, SVG, PNG or JPG</small></label>`).join('')}</div>
   ${J.prints.map(p=>{const a=artOf(p),L=LOCS[p.loc],other=L.side==='front'?'back':'front';return `<section class="print" data-p="${p.id}">
     <div class="thumb"><img src="${artUrl(a,true)}" alt="${esc(a.name)}"></div>
-    <div class="pbody"><div class="row head"><div><h2>${L.n}</h2><p>${esc(a.name)}</p></div>${btn('rmPrint','Remove',`data-v="${p.id}"`)}</div>
+    <div class="pbody"><div class="row head"><div><h2>${L.n}</h2><p>${esc(a.name)}${a.from?', edited':''}</p></div><div class="seg">${btn('edit','Edit art',`data-v="${p.id}"`)}${btn('rmPrint','Remove',`data-v="${p.id}"`)}</div></div>
     <div class="seg" role="group" aria-label="Where it prints">${Object.entries(LOCS).map(([k,l])=>btn('loc',l.n,`data-v="${k}" data-p="${p.id}" aria-pressed="${p.loc===k}" ${p.loc!==k&&J.prints.some(x=>x.loc===k)?'disabled title="Already used in this job"':''}`)).join('')}</div>
     <div class="size"><label for="w-${p.id}">Width in inches</label><input type="range" aria-label="Print width slider" min=".5" max="${fit(a,MAXW)}" step=".25" value="${p.w}" data-w="${p.id}"><input id="w-${p.id}" type="number" min=".5" max="${fit(a,MAXW)}" step=".25" value="${p.w}" data-w="${p.id}"><output>${num(p.w*ratio(a))} in tall</output></div>
     ${a.areas?.length?`<div class="white"><strong>White inside the art</strong><div class="seg" role="group" aria-label="White inside the art">${btn('white','Shirt shows through',`data-v="shirt" data-art="${a.id}" aria-pressed="${a.areas.every(x=>!x.print)}"`)}${btn('white','Print it white',`data-v="print" data-art="${a.id}" aria-pressed="${a.areas.every(x=>x.print)}"`)}${a.areas.length>1?btn('areas','Choose areas',`data-v="${a.id}" aria-pressed="${a.areas.some(x=>x.print)&&a.areas.some(x=>!x.print)}"`):''}</div></div>`:''}
@@ -820,12 +967,12 @@ const side=()=>{$('#side').innerHTML=preview();nav();save()};
 function render(){$('#work').innerHTML=V[J.step]();$('main').dataset.step=J.step;side()}
 /* ---- remembering the job on this computer ---- */
 const KEY='mayhem.mockup-builder.v1';let saveT;
-const pack=()=>JSON.stringify({...J,arts:J.arts.map(a=>({id:a.id,name:a.name,vector:a.vector,bg:a.bg,white:a.white,flip:a.flip,assign:a.assign,src:a.data||(a.data=shrink(a.src,1400).toDataURL('image/png')),fw:a.src.width}))});
+const pack=()=>JSON.stringify({...J,arts:J.arts.map(a=>({id:a.id,name:a.name,vector:a.vector,bg:a.bg,white:a.white,flip:a.flip,from:a.from&&{...a.from,file:undefined,src:undefined},assign:a.assign,src:a.data||(a.data=shrink(a.src,1400).toDataURL('image/png')),fw:a.src.width}))});
 function save(){clearTimeout(saveT);saveT=setTimeout(()=>{try{localStorage.setItem(KEY,pack())}catch(e){try{localStorage.removeItem(KEY)}catch(_){}}},500)}
 async function load(t){
   const d=JSON.parse(t),arts=[];
   for(const a of d.arts){const i=await imgFrom(a.src),c=document.createElement('canvas'),k=(a.fw||i.width)/i.width;c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);
-    const n={id:a.id,name:a.name,vector:a.vector,bg:a.bg,white:a.white||'shirt',flip:a.flip||[],src:c,data:a.src,reloaded:true};n.file=await getFile(a.id)||undefined;process(n);n.assign=a.assign.length===n.inks.length?a.assign:autoAssign(n);arts.push(n)}
+    const n={id:a.id,name:a.name,vector:a.vector,bg:a.bg,white:a.white||'shirt',flip:a.flip||[],from:a.from,src:c,data:a.src,reloaded:true};n.file=await getFile(a.id)||undefined;process(n);n.assign=a.assign.length===n.inks.length?a.assign:autoAssign(n);arts.push(n)}
   J={...fresh(),...d,arts};adding=!J.garments.length;
 }
 /* ---- undo ---- */
@@ -853,7 +1000,7 @@ function inkList(q=''){
   return (s.length?`<h3>Shop inks${w?'':', closest first'}</h3><div class="igrid">${s.map(x=>cell(x.i)).join('')}</div>`:'')+(r.length?`<h3>Other Pantones</h3><div class="igrid">${r.map(cell).join('')}</div>`:'')+(!s.length&&!r.length?`<p>No ink matches ${esc(q)}.</p>`:'');
 }
 const setAssign=(a,i,d,v)=>{const x=a.assign[i],sh=shirts(),both=sh.some(s=>s.dark)&&sh.some(s=>!s.dark);a.assign=a.assign.map((y,n)=>n!==i?y:d&&both?{...x,dark:v}:{idx:v,dark:both?x.dark:null})};
-const A={
+const A={...EDIT,
   go:v=>{msg='';J.step=v;if(v==='garments'&&J.garments.length)adding=false;render();$('#work').focus({preventScroll:true});scrollTo(0,0)},
   sample:async()=>{J=await sampleJob();adding=false;render()},
   garment:v=>{J.gi=+v;J.ci=0;adding=false;colorQ='';render()},
@@ -909,7 +1056,10 @@ async function sampleJob(){
 }
 document.body.insertAdjacentHTML('afterbegin',MINI);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b.dataset.v,b)});
-$('#dlg').addEventListener('click',e=>{if(e.target===$('#dlg'))$('#dlg').close()});
+$('#dlg').addEventListener('click',e=>{if(e.target===$('#dlg')&&!E)$('#dlg').close()});
+$('#dlg').addEventListener('cancel',e=>{if(!E)return;e.preventDefault();if(E.sel.size)EDIT.eClear();else EDIT.eCancel()});
+addEventListener('resize',()=>E?.fit?.());
+document.addEventListener('keydown',e=>{if(!E)return;if((e.key==='Delete'||e.key==='Backspace')&&E.sel.size){e.preventDefault();EDIT.eRemove()}else if((e.metaKey||e.ctrlKey)&&e.key==='z'){e.preventDefault();EDIT.eUndo()}});
 document.addEventListener('input',e=>{const t=e.target,d=t.dataset;
   if(d.i){J[d.i]=t.value;nav();save()}
   else if(t.id==='styleq'){query=t.value;$('#styles').innerHTML=styleList()}
